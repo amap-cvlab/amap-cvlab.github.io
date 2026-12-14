@@ -1,30 +1,19 @@
 # coding=utf-8
 """
 Generate profile README files (Markdown) and Website (HTML).
-Reads from content.json (papers) and static.json (static text).
+Reads content.json (papers), static.json (profile), homepage.json (projects) and news.json.
 Links external style.css and script.js.
 """
 
 import json
 import os
 import re
+from datetime import date
+from html import escape
 from urllib.parse import quote
 
 # --- 全局配置 ---
 DEFAULT_STARS = True  # 默认是否显示 GitHub Stars
-
-
-# ----------------------------
-# 1. 辅助函数：Markdown 转 HTML
-# ----------------------------
-def md_to_html(text):
-    if not text:
-        return ""
-    text = re.sub(r"\*\*(.*?)\*\*", r"<strong>\1</strong>", text)
-    text = re.sub(r"\*(.*?)\*", r"<em>\1</em>", text)
-    text = re.sub(r"\[(.*?)\]\((.*?)\)", r'<a href="\2" target="_blank">\1</a>', text)
-    text = text.replace("\n", "<br>")
-    return text
 
 
 def qs(s, safe="") -> str:
@@ -79,10 +68,9 @@ class Publish(Badge):
 
 
 class GitHub(Badge):
-    def __init__(self, repo, id="Code", stars=None, not_finished=False):
+    def __init__(self, repo, stars=None, not_finished=False):
         label = "GitHub"
-        if not_finished:
-            id = "Code (Comming Soon)"
+        id = "Code (Coming Soon)" if not_finished else "Code"
         self.stars = stars if stars is not None else DEFAULT_STARS
         self.stars = self.stars and not not_finished
         super().__init__(
@@ -159,78 +147,19 @@ def create_badge(badge_type: str, **kwargs) -> Badge:
     return mapping[badge_type](**kwargs) if badge_type in mapping else None
 
 
-# ----------------------------
-# 3. HTML Badge 生成器
-# ----------------------------
-def create_html_badge(badge_type, data):
-    url, icon, label = "", "", ""
-    badge_type = badge_type.lower()
-
-    if badge_type == "project":
-        url, label, icon = data.get("url", "#"), "Project", "fas fa-globe"
-    elif badge_type == "arxiv":
-        url, label, icon = (
-            f"https://arxiv.org/abs/{data.get('id', '')}",
-            "arXiv",
-            "fas fa-file-pdf",
-        )
-    elif badge_type == "publish":
-        url, label, icon = (
-            data.get("url", "#"),
-            data.get("id", "Conference"),
-            "fas fa-landmark",
-        )
-    elif badge_type == "huggingface":
-        url, label, icon = (
-            f"https://huggingface.co/{data.get('repo', '')}",
-            "HuggingFace",
-            "fas fa-face-smile",
-        )
-    elif badge_type == "modelscope":
-        url, label, icon = (
-            f"https://modelscope.cn/models/{data.get('repo', '')}",
-            "ModelScope",
-            "fas fa-cube",
-        )
-
-    # --- GitHub 特殊处理 ---
-    elif badge_type == "github":
-        repo = data.get("repo", "")
-        url = f"https://github.com/{repo}"
-        label = "Code"
-
-        not_finished = data.get("not_finished", False)
-        if not_finished:
-            label = "Coming Soon"
-
-        show_stars = data.get("stars", DEFAULT_STARS)
-        # data-github-repo 属性是 JS 查找的关键
-        data_attr = (
-            f'data-github-repo="{repo}"' if (show_stars and not not_finished) else ""
-        )
-
-        # 结构：<a ... data-github-repo="xxx"> <i...> Code <span class="star-suffix" style="display:none"> ( <span class="star-count"></span> <i...> ) </span> </a>
-        html = (
-            f'<a href="{url}" target="_blank" class="badge badge-github" {data_attr}>'
-        )
-        html += f'<i class="fab fa-github"></i> {label}'
-
-        if show_stars and not not_finished:
-            html += '<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span>'
-
-        html += "</a>"
-        return html
-
-    else:
-        return ""
-
-    return f'<a href="{url}" target="_blank" class="badge badge-{badge_type}"><i class="{icon}"></i> {label}</a>'
+def featured_news(news):
+    return sorted((item for item in news if "featured" in item), key=lambda item: item["featured"])
 
 
-# ----------------------------
-# 4. 生成器逻辑
-# ----------------------------
-def generate_markdown(static_data, content_data, locale, output_file):
+def news_date(value, zh):
+    if len(value) == 7:
+        month = date.fromisoformat(value + "-01")
+        return f"{month.year}年{month.month}月" if zh else month.strftime("%b %Y")
+    day = date.fromisoformat(value)
+    return f"{day.year}年{day.month}月{day.day}日" if zh else day.strftime("%b %d, %Y").replace(" 0", " ")
+
+
+def generate_markdown(static_data, content_data, news, locale, output_file):
     lines = []
     suffix = "_zh" if locale == "zh" else ""
     s = static_data
@@ -250,9 +179,17 @@ def generate_markdown(static_data, content_data, locale, output_file):
     lines.append(f"{s['welcome']}\n")
 
     lines.append(f"# 🔈 {s['news']['title']}\n")
-    for item in s["news"]["items"]:
-        lines.append(f"- {item}")
-    lines.append("\n")
+    def news_line(item):
+        name = item.get("name_" + locale, item["name"])
+        url = item["url"]
+        title = f"[**{name}**]({url})" if not url.startswith("#") else f"**{name}**"
+        return f"- {news_date(item['date'], locale == 'zh')} – {title} {item[locale]}"
+
+    lines.extend(news_line(item) for item in featured_news(news))
+    archive = "全部动态" if locale == "zh" else "All news"
+    lines.append(f"\n<details>\n<summary>{archive} ({len(news)})</summary>\n")
+    lines.extend(news_line(item) for item in news)
+    lines.append("\n</details>\n")
 
     lines.append(f"# 🔧 {s['tech']['title']}\n")
     badge_order = ["project", "publish", "arxiv", "github", "huggingface", "modelscope"]
@@ -283,141 +220,205 @@ def generate_markdown(static_data, content_data, locale, output_file):
     print(f"✅ Generated Markdown: {output_file}")
 
 
-def generate_html(static_data, content_data, locale, output_file):
-    suffix = "_zh" if locale == "zh" else ""
-    s = static_data
+def on_homepage(paper, popular_repos):
+    """Include recent acceptances and high-star repositories alongside featured reports."""
+    venue = paper.get("publish", {}).get("id", "")
+    year = re.search(r"\b(20\d{2})\b", venue)
+    return (bool(year and int(year[1]) >= 2025)
+            or paper.get("github", {}).get("repo") in popular_repos
+            or paper.get("homepage", False))
 
-    # HTML Template (修正 Logo 路径)
-    template = """<!DOCTYPE html>
-<html lang="{lang}">
+
+def paper_item(paper, zh):
+    title = re.sub(r"^[^a-zA-Z0-9]+", "", paper["title"])
+    if "short_name" in paper:
+        title = paper["short_name"] + " · " + title
+    venue = ""
+    publication = paper.get("publish")
+    if publication:
+        label = escape(publication["id"])
+        url = publication["url"]
+        venue = f'<a class="venue" href="{escape(url)}">{label}</a>' if url else f'<span class="venue">{label}</span>'
+    links = []
+    if "arxiv" in paper:
+        links.append(("arXiv", "https://arxiv.org/abs/" + paper["arxiv"]["id"]))
+    if "project" in paper:
+        links.append(("主页" if zh else "Project", paper["project"]["url"]))
+    github = paper.get("github")
+    if github and not github.get("not_finished"):
+        links.append(("代码" if zh else "Code", "https://github.com/" + github["repo"]))
+    for key, label, base in [
+        ("huggingface", "Hugging Face", "https://huggingface.co/"),
+        ("modelscope", "ModelScope", "https://modelscope.cn/models/"),
+    ]:
+        if key in paper:
+            prefix = "datasets/" if paper[key].get("dataset") else ""
+            links.append((label, base + prefix + paper[key]["repo"]))
+    links.extend(paper.get("demos", {}).items())
+    resources = " ".join(f'<a href="{escape(url)}">{escape(label)}</a>' for label, url in links)
+    return f'<li><span>{escape(title)}</span><div>{venue} {resources}</div></li>'
+
+
+def research_index(topics, home, zh):
+    topics = {t["title"]: t for t in topics}
+    groups = []
+    for title in home["research"]:
+        topic = topics[title]
+        label = topic["title_zh" if zh else "title"]
+        papers = "\n".join(paper_item(p, zh) for p in topic["papers"]
+                           if on_homepage(p, home["repos_over_200_stars"]))
+        groups.append(f"""<details>
+          <summary>{escape(label)}<span aria-hidden="true"></span></summary>
+          <ul class="papers">{papers}</ul>
+        </details>""")
+    return "\n".join(groups)
+
+
+def generate_html(static_data, content_data, home, locale, output_file):
+    zh = locale == "zh"
+    def tr(en, cn):
+        return cn if zh else en
+
+    title = static_data["hero"]["title"]
+    nav = static_data["nav"]
+    projects = tr("Projects", "精选项目")
+    news = static_data["news"]["title"]
+    research = tr("Research", "研究方向")
+    visitor_map = home["visitor_map"]
+    map_label = tr("Visitor Map", "访客地图")
+    asset_version = "20261214"
+    external = '<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>'
+    arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-9-9 9 9-9 9"/></svg>'
+    slides, switches = [], []
+    for i, p in enumerate(home["projects"]):
+        cover = p["cover"]
+        image = f'assets/covers/{cover}.webp'
+        name = p["name"]
+        active = ' is-active' if i == 0 else ''
+        state = '' if i == 0 else ' inert aria-hidden="true"'
+        priority = 'high' if i == 0 else 'low'
+        slides.append(f"""<article class="slide{active}" id="{cover}"{state}>
+          <img class="scene" src="{image}" alt="{p.get('alt_' + locale, '')}" fetchpriority="{priority}">
+          <div class="copy">
+            <h2>{name}</h2>
+            <p>{escape(p[locale])}</p>
+            <a class="visit" href="{p['url']}" aria-label="{tr('View project', '项目主页')} · {name}">{tr('View project', '项目主页')}{external}</a>
+          </div>
+        </article>""")
+        prefix, separator, short_name = name.partition("-")
+        switches.append(f"""<a href="{p['url']}" aria-controls="{cover}" aria-label="{name}" class="choice{active}">
+              <span>{prefix}{separator}</span>{short_name}</a>""")
+    def story(item):
+        name = item.get("name_" + locale, item["name"])
+        detail = escape(item[locale])
+        icon = arrow if item["url"].startswith("#") else external
+        return f"""<li><a href="{escape(item['url'])}">
+          <time datetime="{item['date']}">{news_date(item['date'], zh)}</time>
+          <span><strong>{escape(name)}</strong> {detail}</span>{icon}</a></li>"""
+
+    stories = home["news"]
+    highlights = "".join(story(item) for item in featured_news(stories))
+    years = sorted({item["date"][:4] for item in stories}, reverse=True)
+    filters = "".join(f'<button data-year="{year}" aria-pressed="false">{year}</button>' for year in years)
+    archive = "".join(story(item) for item in stories)
+
+    description = tr("At Alibaba AMAP CV Lab, we study how machines see the world, model it in 3D and act in it.",
+                     "高德视觉技术中心研究如何让机器感知物理世界、重建三维空间，并在其中自主行动。")
+    page = f"""<!doctype html>
+<html lang="{tr('en','zh-CN')}">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{hero_title}</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content="{description}">
+  <link rel="icon" type="image/png" href="profile/assets/amap-cvlab.png">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh" href="index.zh.html">
+  <link rel="preload" href="assets/fonts/outfit.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v={asset_version}">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="script.js?v={asset_version}"></script>
 </head>
-<body>
-    <nav>
-        <div class="logo-area">
-            <!-- 修正 Logo 路径 -->
-            <img src="profile/assets/amap-cvlab.png" alt="Logo">
-            <span>{hero_title}</span>
-        </div>
-        <div class="nav-links">
-            <a href="#about">{nav_home}</a>
-            <a href="#news">{nav_news}</a>
-            <a href="#tech">{nav_tech}</a>
-            <a href="https://github.com/amap-cvlab">GitHub</a>
-            <a href="{lang_link}" class="lang-btn">{lang_label}</a>
-        </div>
+<body id="top">
+  <header id="about">
+    <h1><a href="#top"><img src="profile/assets/amap-cvlab.png" width="200" height="200" alt="">{title}</a></h1>
+    <nav id="navigation" aria-label="{tr('Main navigation','主导航')}">
+      <a href="#projects">{projects}</a>
+      <a href="#news">{news}</a>
+      <a href="#tech">{research}</a>
+      <a href="https://github.com/amap-cvlab">GitHub {external}</a>
     </nav>
-
-    <section class="hero" id="about">
-        <h1>{hero_title}</h1>
-        <div class="hero-content">
-            <p>{hero_desc}</p>
-            <p>{hero_intro}</p>
-            <ul>{hero_domains}</ul>
-            <p>{hero_outro}</p>
+    <a class="language" href="{nav['lang_link']}" lang="{tr('zh','en')}">{nav['lang_label']}</a>
+    <button class="menu" hidden aria-controls="navigation" aria-expanded="false" aria-label="{tr('Menu','菜单')}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
+    </button>
+  </header>
+  <main>
+    <section id="projects" aria-label="{projects}" aria-roledescription="{tr('carousel','轮播')}">
+      <div class="stage">
+        {"".join(slides)}
+        <div class="carousel-nav">
+          <div class="choices" role="group" aria-label="{tr('Select a project','选择项目')}">
+            {"".join(switches)}
+          </div>
+          <div class="controls" hidden>
+            <button class="rotate" data-play="{tr('Play slideshow','自动轮播')}" data-pause="{tr('Pause slideshow','暂停轮播')}">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7 3v18M17 3v18"/><path class="play" d="M5 2 21 12 5 22Z"/></svg>
+            </button>
+            <button class="previous" aria-label="{tr('Previous project','上一个项目')}">{arrow}</button>
+            <button class="next" aria-label="{tr('Next project','下一个项目')}">{arrow}</button>
+          </div>
         </div>
+      </div>
+      <div class="status" role="status"></div>
     </section>
-
-    <div class="container">
-        <section id="news" style="margin-bottom: 4rem;">
-            <h2 class="section-title">{news_title}</h2>
-            <ul class="news-list">{news_html}</ul>
-        </section>
-
-        <section id="tech">
-            <h2 class="section-title">{tech_title}</h2>
-            {papers_html}
-        </section>
-    </div>
-
-    <footer>
-        <p>{footer}</p>
-        <div style="margin-top: 20px;">{analytics}</div>
-    </footer>
-    <script src="script.js"></script>
+    <section class="chapter" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">{news}</h2>
+      <div>
+        <ul class="highlights">{highlights}</ul>
+        <details class="history">
+          <summary>{tr('All news', '全部动态')} ({len(stories)})<span aria-hidden="true"></span></summary>
+          <div class="years" role="group" aria-label="{tr('Filter by year', '按年份筛选')}" hidden>
+            <button data-year="" aria-pressed="true">{tr('All', '全部')}</button>{filters}
+          </div>
+          <ul class="timeline" tabindex="0" aria-label="{tr('News archive','历史动态')}">{archive}</ul>
+        </details>
+      </div>
+    </section>
+    <section class="chapter" id="tech" aria-labelledby="research-title">
+      <div class="intro">
+        <h2 id="research-title">{research}</h2>
+        <p>{description}</p>
+        <figure>
+          <video controls muted loop playsinline preload="none" width="960" height="540"
+            aria-label="{tr('Robot manipulation and outdoor navigation','机械臂操作与户外导航')}"
+            poster="assets/abot-world-preview.webp" src="assets/abot-world-preview.mp4"></video>
+          <figcaption><a href="{home['projects'][0]['url']}">{tr('ABot-World-0.5 demo','ABot-World-0.5 演示视频')} {external}</a></figcaption>
+        </figure>
+      </div>
+      <div class="areas">
+        {research_index(content_data, home, zh)}
+      </div>
+    </section>
+  </main>
+  <footer id="footer">
+    <span>© {stories[0]['date'][:4]} {title}
+      <a class="visitor-map" href="{escape(visitor_map['url'])}" data-counter="{escape(visitor_map['counter'])}"
+         title="{map_label}" aria-label="{map_label}" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>
+        </svg>
+      </a>
+    </span>
+    <a href="#top">{tr('Back to top','返回顶部')}{arrow}</a>
+  </footer>
 </body>
-</html>"""
-
-    # 1. Process Static Content
-    hero_desc = md_to_html(s["hero"]["desc"])
-    hero_intro = md_to_html(s["hero"]["intro"])
-    hero_outro = md_to_html(s["hero"]["outro"]).replace("\n", "<br>")
-    domain_html = "".join([f"<li>{md_to_html(d)}</li>" for d in s["hero"]["domains"]])
-    news_html = "".join([f"<li>{md_to_html(item)}</li>" for item in s["news"]["items"]])
-    analytics_code = s.get("analytics", "")
-
-    # 2. Process Papers
-    papers_html = ""
-    badge_order = ["project", "publish", "arxiv", "github", "huggingface", "modelscope"]
-
-    for topic in content_data:
-        t_title = topic.get(f"title{suffix}")
-        t_intro = topic.get(f"intro{suffix}")
-        if not t_title:
-            continue
-
-        t_intro_html = md_to_html(t_intro)
-
-        papers_html += f"""
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">{topic.get("icon", "")}</div>
-                <div class="domain-title">{t_title}</div>
-            </div>
-            <div class="domain-intro">{t_intro_html}</div>
-            <div class="papers-grid">
-        """
-
-        for paper in topic.get("papers", []):
-            if not paper.get("title"):
-                continue
-
-            p_title = paper.get("title")
-            p_desc_raw = paper.get(f"intro{suffix}", "")
-            p_desc_html = md_to_html(p_desc_raw)
-
-            badges_html = ""
-            for b_type in badge_order:
-                if b_type in paper:
-                    badges_html += create_html_badge(b_type, paper[b_type])
-
-            papers_html += f"""
-                <div class="paper-card">
-                    <div class="paper-title">{p_title}</div>
-                    <div class="paper-desc">{p_desc_html}</div>
-                    <div class="badge-container">{badges_html}</div>
-                </div>
-            """
-        papers_html += "</div></div>"
-
-    final_html = template.format(
-        lang=locale,
-        hero_title=s["hero"]["title"],
-        nav_home=s["nav"]["home"],
-        nav_news=s["nav"]["news"],
-        nav_tech=s["nav"]["tech"],
-        lang_link=s["nav"]["lang_link"],
-        lang_label=s["nav"]["lang_label"],
-        hero_desc=hero_desc,
-        hero_intro=hero_intro,
-        hero_domains=domain_html,
-        hero_outro=hero_outro,
-        news_title=s["news"]["title"],
-        news_html=news_html,
-        tech_title=s["tech"]["title"],
-        papers_html=papers_html,
-        footer=s["footer"],
-        analytics=analytics_code,
-    )
-
+</html>
+"""
     with open(output_file, "w", encoding="utf-8") as f:
-        f.write(final_html)
-    print(f"✅ Generated HTML: {output_file}")
+        f.write(page)
+    print(f"Generated HTML: {output_file}")
 
 
 if __name__ == "__main__":
@@ -435,11 +436,15 @@ if __name__ == "__main__":
     content_data = load_json("content.json")
     static_data = load_json("static.json")
 
-    if content_data and static_data:
-        generate_markdown(static_data["en"], content_data, "en", "README.md")
-        generate_html(static_data["en"], content_data, "en", "index.html")
-        generate_markdown(static_data["zh"], content_data, "zh", "README_zh.md")
-        generate_html(static_data["zh"], content_data, "zh", "index.zh.html")
+    home = load_json("homepage.json")
+    news = load_json("news.json")
+
+    if content_data and static_data and home and news:
+        home["news"] = sorted(news, key=lambda item: item["date"], reverse=True)
+        generate_markdown(static_data["en"], content_data, home["news"], "en", "README.md")
+        generate_html(static_data["en"], content_data, home, "en", "index.html")
+        generate_markdown(static_data["zh"], content_data, home["news"], "zh", "README_zh.md")
+        generate_html(static_data["zh"], content_data, home, "zh", "index.zh.html")
         print("🎉 All files generated successfully!")
     else:
         print("❌ Error: Missing json files")

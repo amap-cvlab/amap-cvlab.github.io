@@ -7,6 +7,68 @@
         "intro_zh": "融合感知、地图与决策的核心技术，推动高精地图、自动驾驶感知与时空智能的深度融合。团队聚焦于构建下一代 3D 地图引擎、交通规则理解与场景级行为建模，让 AI 在真实城市道路中具备空间理解与可解释决策能力。",
         "papers": [
             {
+                "title": "Why Users Go There: World Knowledge-Augmented Generative Next POI Recommendation",
+                "intro": "The model uses world knowledge about places to infer why people visit them and predict where they may go next.",
+                "intro_zh": "模型借助有关地点的常识推断用户的到访动机，预测下一处可能到访的地点。",
+                "arxiv": {
+                    "id": "2605.11807"
+                },
+                "publish": {
+                    "id": "EMNLP 2026",
+                    "url": "https://aclanthology.org/2026.emnlp-main.2217/"
+                }
+            },
+            {
+                "title": "Reasoning Over Space: Enabling Geographic Reasoning for LLM-Based Generative Next POI Recommendation",
+                "intro": "Reasoning Over Space incorporates geographic relationships into predictions of the next place a person will visit.",
+                "intro_zh": "Reasoning Over Space 利用地点之间的地理关系，预测用户接下来可能前往的地点。",
+                "publish": {
+                    "id": "ACL 2026",
+                    "url": "https://aclanthology.org/2026.acl-long.332/"
+                },
+                "github": {
+                    "repo": "amap-cvlab/Reasoning-Over-Space"
+                },
+                "arxiv": {
+                    "id": "2601.04562"
+                }
+            },
+            {
+                "title": "AMap: Distilling Future Priors for Ahead-Aware Online HD Map Construction",
+                "intro": "AMap uses future observations during training to help a vehicle anticipate road geometry beyond its current view.",
+                "intro_zh": "AMap 在训练时利用未来帧提供的信息，帮助车辆推断当前视野以外的道路几何结构。",
+                "project": {
+                    "id": "AMap",
+                    "url": "https://buaa-rickyli.github.io/AMap/"
+                },
+                "arxiv": {
+                    "id": "2512.19150"
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.pdf"
+                }
+            },
+            {
+                "title": "MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving",
+                "intro": "MindDriver combines visual and textual reasoning to connect scene understanding with driving decisions.",
+                "intro_zh": "MindDriver 结合视觉与文本推理，逐步从道路场景理解推导出驾驶决策。",
+                "arxiv": {
+                    "id": "2602.21952"
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html"
+                },
+                "github": {
+                    "repo": "hotdogcheesewhite/MindDriver"
+                },
+                "huggingface": {
+                    "repo": "zhangthu/minddrive",
+                    "model": true
+                }
+            },
+            {
                 "title": "🛣 Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps",
                 "intro": "The first benchmark for Online Navigation Refinement, which proposes a path-aware transformer to associate standard maps with online perception and unifies global topology with real-time geometry for low-cost lane-level navigation.",
                 "intro_zh": "首个在线导航细化基准，提出路径感知Transformer将标准地图与在线感知关联，并统一了全局拓扑与实时几何信息，从而实现了低成本的车道级导航。",
@@ -19,7 +81,7 @@
                 },
                 "publish": {
                     "id": "ICLR 2026",
-                    "url": ""
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/884baf65392170763b27c914087bde01-Abstract-Conference.html"
                 },
                 "github": {
                     "repo": "WallelWan/OMA-MAT",
@@ -39,7 +101,7 @@
                 },
                 "publish": {
                     "id": "NeurIPS 2025 (Spotlight)",
-                    "url": "https://neurips.cc/virtual/2025/poster/116"
+                    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/61466f2c7a87edfa5898665c70af0e90-Abstract-Conference.html"
                 },
                 "github": {
                     "repo": "MIV-XJTU/FSDrive",
@@ -47,7 +109,7 @@
                 }
             },
             {
-                "title": "🗺 UniMapGen: A Generative Frameworkfor Large-Scale Map Construction from Multi-modal Data",
+                "title": "🗺 UniMapGen: A Generative Framework for Large-Scale Map Construction from Multi-modal Data",
                 "intro": "A generative unified framework that autoregressively generates smooth and topologically consistent vectorized maps from multi-modal inputs, enabling scalable, occlusion-robust city-scale mapping without costly on-site data collection.",
                 "intro_zh": "一个生成式统一框架，可以通过自回归方式从多模态输入中生成平滑且拓扑一致的矢量化地图，实现可扩展的、对遮挡具有鲁棒性的大规模城市地图构建，同时无需昂贵的现场数据采集。",
                 "project": {
@@ -59,7 +121,7 @@
                 },
                 "publish": {
                     "id": "AAAI 2026 (Oral)",
-                    "url": "https://arxiv.org/pdf/2509.22262"
+                    "url": "https://doi.org/10.1609/aaai.v40i15.38219"
                 },
                 "github": {
                     "repo": "amap-cvlab/UniMapGen"
@@ -78,7 +140,7 @@
                 },
                 "publish": {
                     "id": "AAAI 2026",
-                    "url": "https://arxiv.org/abs/2409.05352"
+                    "url": "https://doi.org/10.1609/aaai.v40i15.38223"
                 },
                 "github": {
                     "repo": "MIV-XJTU/PriorDrive"
@@ -97,6 +159,10 @@
                 },
                 "github": {
                     "repo": "MIV-XJTU/PAMR"
+                },
+                "publish": {
+                    "id": "AAAI 2026",
+                    "url": "https://doi.org/10.1609/aaai.v40i9.37619"
                 }
             },
             {
@@ -104,11 +170,14 @@
                 "intro": "A generative framework that reframes lane network learning as a process of incrementally building an adjacency matrix.",
                 "intro_zh": "一种以增量式构建邻接矩阵过程重新阐释车道网学习的生成框架。",
                 "arxiv": {
-                    "id": "2507.04822v1"
+                    "id": "2507.04822"
                 },
                 "publish": {
                     "id": "ICCV 2025",
                     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_SeqGrowGraph_Learning_Lane_Topology_as_a_Chain_of_Graph_Expansions_ICCV_2025_paper.pdf"
+                },
+                "github": {
+                    "repo": "MIV-XJTU/SeqGrowGraph"
                 }
             },
             {
@@ -125,6 +194,9 @@
                 "publish": {
                     "id": "CVPR 2025 (Highlight)",
                     "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chang_Driving_by_the_Rules_A_Benchmark_for_Integrating_Traffic_Sign_CVPR_2025_paper.pdf"
+                },
+                "github": {
+                    "repo": "MIV-XJTU/MapDR"
                 }
             }
         ]
@@ -174,7 +246,7 @@
                     "url": "https://fantasy-amap.github.io/fantasy-talking2/"
                 },
                 "arxiv": {
-                    "id": "2508.11255v1"
+                    "id": "2508.11255"
                 },
                 "github": {
                     "repo": "Fantasy-AMAP/fantasy-talking2",
@@ -182,7 +254,7 @@
                 },
                 "publish": {
                     "id": "AAAI 2026",
-                    "url": "https://doi.org/10.48550/arXiv.2508.11255"
+                    "url": "https://doi.org/10.1609/aaai.v40i12.37962"
                 }
             },
             {
@@ -202,7 +274,7 @@
                 },
                 "publish": {
                     "id": "AAAI 2026",
-                    "url": "https://doi.org/10.48550/arXiv.2509.01232"
+                    "url": "https://doi.org/10.1609/aaai.v40i10.37758"
                 }
             },
             {
@@ -245,7 +317,7 @@
                 }
             },
             {
-                "title": "💃🏻 HumanRig: Learning Automatic Rigging for Humanoid Characters in Animation",
+                "title": "HumanRig: Learning Automatic Rigging for Humanoid Character in a Large Scale Dataset",
                 "intro": "The first dataset for automatic rigging of 3D generated digital humans and a transformer-based end-to-end automatic rigging algorithm.",
                 "intro_zh": "首个面向3D生成数字人的自动绑骨数据集以及基于变换器的端到端自动绑骨算法。",
                 "project": {
@@ -277,61 +349,192 @@
         "intro_zh": "研究智能体在虚拟与物理环境中的感知、思考与行动机制。通过视觉语言模型与强化学习的结合，构建可在三维空间中感知环境、规划目标、执行任务的具身智能体，为机器人与虚拟人提供统一的认知框架。",
         "papers": [
             {
-                "title": "🧠 JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation",
-                "intro": "The first visual-language navigation agent with dual implicit memory decouples visual semantics and spatial perception and models them respectively as compact implicit neural representations.",
-                "intro_zh": "首个具备双重隐式记忆的视觉语言导航智能体，解耦视觉语义和空间感知，并分别建模为紧凑的隐式神经表示。",
+                "title": "ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution",
+                "homepage": true,
+                "intro": "ABot-ER combines scene understanding, spatial reasoning and task planning for robots.",
+                "intro_zh": "ABot-ER 让机器人理解场景、判断空间关系并规划任务步骤。",
                 "project": {
-                    "id": "JanusVLN",
-                    "url": "https://miv-xjtu.github.io/JanusVLN.github.io/"
+                    "id": "ABot-ER",
+                    "url": "https://amap-cvlab.github.io/ABot-ER/"
                 },
                 "arxiv": {
-                    "id": "2509.22548"
+                    "id": "2610.18355"
                 },
                 "github": {
-                    "repo": "MIV-XJTU/JanusVLN",
-                    "stars": true
-                },
-                "modelscope": {
-                    "repo": "misstl/JanusVLN_Extra",
-                    "model": true
-                },
-                "publish": {
-                    "id": "ICLR 2026",
-                    "url": ""
+                    "repo": "amap-cvlab/ABot-ER"
                 }
             },
             {
-                "title": "CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation",
-                "intro": "A novel cross-embodiment local navigation framework, which can serve as a \"one brain, multiple forms\", plug-and-play fast system.",
-                "intro_zh": "一个新颖的跨具身实体的局部导航框架，可用作一脑多形、可插拔的快系统。",
+                "title": "ABot-N1: Toward a General Visual Language Navigation Foundation Model",
+                "intro": "ABot-N1 guides robots through indoor and outdoor environments using visual observations and language instructions.",
+                "intro_zh": "ABot-N1 结合视觉观察和语言指令，引导机器人在室内外环境中导航。",
                 "project": {
-                    "id": "CE-Nav",
-                    "url": "https://ce-nav.github.io/"
+                    "id": "ABot-N",
+                    "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/"
                 },
                 "arxiv": {
-                    "id": "2509.23203"
+                    "id": "2607.10383"
                 },
                 "github": {
-                    "repo": "amap-cvlab/CE-Nav"
-                },
-                "publish": {
-                    "id": "ICLR 2026",
-                    "url": ""
+                    "repo": "amap-cvlab/ABot-Navigation"
                 }
             },
             {
-                "title": "OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation",
-                "intro": "OmniNav is a unified embodied navigation framework that combines a lightweight, real-time (up to 5 Hz) continuous waypoint policy with a fast–slow planning architecture and large-scale vision-language multi-task training to robustly handle instruction-, object-, and point-goal navigation and frontier exploration, achieving state-of-the-art performance and real-world validation.",
-                "intro_zh": "OmniNav提出统一的机器人导航框架，以低延迟的连续航点策略与快慢协同规划结合多任务、通用视觉语言数据增强理解能力，在指令目标、物体目标、点目标及前沿探索任务上实现更高精度、泛化与成功率，并获真实部署验证。",
+                "title": "ABot-N0: Technical Report on the VLA Foundation Model for Versatile Embodied Navigation",
+                "intro": "ABot-N0 connects vision and language to actions across embodied navigation tasks.",
+                "intro_zh": "ABot-N0 将视觉观测和语言指令转化为导航动作，支持多种具身导航任务。",
                 "arxiv": {
-                    "id": "2509.25687"
+                    "id": "2602.11598"
                 },
                 "github": {
-                    "repo": "amap-cvlab/OmniNav"
+                    "repo": "amap-cvlab/ABot-Navigation"
+                },
+                "project": {
+                    "id": "ABot-N0",
+                    "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N0/"
+                }
+            },
+            {
+                "title": "ABot-M0.5: Unified Mobility-and-Manipulation World Action Model",
+                "intro": "ABot-M0.5 coordinates robot motion and manipulation in one model.",
+                "intro_zh": "ABot-M0.5 用同一模型协调机器人的移动与操作。",
+                "project": {
+                    "id": "ABot-M",
+                    "url": "https://amap-cvlab.github.io/ABot-Manipulation/"
+                },
+                "arxiv": {
+                    "id": "2607.00678"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Manipulation"
+                }
+            },
+            {
+                "title": "ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning",
+                "intro": "ABot-M0 learns an action manifold for robotic manipulation across tasks.",
+                "intro_zh": "ABot-M0 学习不同操作任务共享的动作流形，指导机器人操作。",
+                "arxiv": {
+                    "id": "2602.11236"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Manipulation"
+                },
+                "project": {
+                    "id": "ABot-M0",
+                    "url": "https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html"
+                }
+            },
+            {
+                "title": "ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory",
+                "intro": "ABot-AgentOS gives robotic agents persistent multimodal memory across tasks.",
+                "intro_zh": "ABot-AgentOS 为机器人智能体提供跨任务的长期多模态记忆。",
+                "arxiv": {
+                    "id": "2607.10350"
+                },
+                "homepage": true
+            },
+            {
+                "title": "ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents",
+                "intro": "ABot-Claw lets robotic agents retain experience and cooperate over repeated tasks.",
+                "intro_zh": "ABot-Claw 让机器人在多次任务中积累经验，并与其他机器人协作。",
+                "arxiv": {
+                    "id": "2604.10096"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Claw"
+                }
+            },
+            {
+                "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
+                "intro": "ALAM learns latent actions from video by constraining how motion composes over time and how it reverses.",
+                "intro_zh": "ALAM 利用动作在时间上的组合和逆向关系，从视频中学习潜在动作表示，用于机器人操作。",
+                "arxiv": {
+                    "id": "2605.10819"
                 },
                 "publish": {
-                    "id": "ICLR 2026",
-                    "url": ""
+                    "id": "NeurIPS 2026",
+                    "url": "https://neurips.cc/virtual/2026/poster/152511"
+                },
+                "github": {
+                    "repo": "Mark-zjtang/ALAM"
+                }
+            },
+            {
+                "title": "Explore Like Humans: Autonomous Exploration with Online SG-Memo Construction for Embodied Agents",
+                "short_name": "ABot-Explorer",
+                "intro": "ABot-Explorer builds and updates a scene graph as a robot explores an unfamiliar environment.",
+                "intro_zh": "ABot-Explorer 在探索陌生环境时实时构建并更新场景图。",
+                "arxiv": {
+                    "id": "2604.19034"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Explorer"
+                },
+                "publish": {
+                    "id": "IROS 2026 (Oral)",
+                    "url": "https://doi.org/10.1109/IROS61738.2026.11777620"
+                }
+            },
+            {
+                "title": "AsyncShield: A Plug-and-Play Edge Adapter for Asynchronous Cloud-based VLA Navigation",
+                "intro": "AsyncShield adapts navigation actions on the robot while a remote model processes observations.",
+                "intro_zh": "AsyncShield 在云端模型处理观测的同时，在机器人端调整导航动作。",
+                "arxiv": {
+                    "id": "2604.24086"
+                },
+                "publish": {
+                    "id": "IROS 2026 (Oral)",
+                    "url": "https://dblp.org/rec/conf/iros/YangCGWXSWLX26"
+                }
+            },
+            {
+                "title": "SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation",
+                "intro": "SocialNav studies how a robot can navigate shared spaces while accounting for the people around it.",
+                "intro_zh": "SocialNav 研究机器人如何在人群中导航，兼顾周围行人的活动。",
+                "arxiv": {
+                    "id": "2511.21135"
+                },
+                "github": {
+                    "repo": "AMAP-EAI/SocialNav"
+                },
+                "project": {
+                    "id": "SocialNav",
+                    "url": "https://amap-eai.github.io/SocialNav/"
+                },
+                "publish": {
+                    "id": "CVPR 2026 (Oral, Best Paper Candidate)",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.html"
+                }
+            },
+            {
+                "title": "AstraNav-Memory: Contexts Compression for Long Memory",
+                "intro": "AstraNav-Memory compresses past observations to retain context over long navigation routes.",
+                "intro_zh": "AstraNav-Memory 压缩历史观测，在长距离导航中保留场景信息。",
+                "arxiv": {
+                    "id": "2512.21627"
+                },
+                "github": {
+                    "repo": "amap-cvlab/AstraNav-Memory"
+                },
+                "project": {
+                    "id": "AstraNav-Memory",
+                    "url": "https://astra-amap.github.io/AstraNav-Memory.github.io/"
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html"
+                }
+            },
+            {
+                "title": "NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction",
+                "intro": "NavForesee combines hierarchical planning with short- and long-term predictions for navigation.",
+                "intro_zh": "NavForesee 结合分层规划与长短期预测，指导机器人导航。",
+                "arxiv": {
+                    "id": "2512.01550"
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_NavForesee_A_Unified_Vision-Language_World_Model_for_Hierarchical_Planning_and_CVPR_2026_paper.html"
                 }
             },
             {
@@ -356,14 +559,84 @@
                 "modelscope": {
                     "repo": "amap_cvlab/FantasyVLN",
                     "model": true
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.pdf"
                 }
             },
             {
-                "title": "Seeing Space and Motion: Enhancing Latent Actions with Spatial and Dynamic Awareness for VLA",
+                "title": "CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation",
+                "intro": "A novel cross-embodiment local navigation framework, which can serve as a \"one brain, multiple forms\", plug-and-play fast system.",
+                "intro_zh": "一个新颖的跨具身实体的局部导航框架，可用作一脑多形、可插拔的快系统。",
+                "project": {
+                    "id": "CE-Nav",
+                    "url": "https://ce-nav.github.io/"
+                },
+                "arxiv": {
+                    "id": "2509.23203"
+                },
+                "github": {
+                    "repo": "amap-cvlab/CE-Nav"
+                },
+                "publish": {
+                    "id": "ICLR 2026",
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/514bdfb12b318ad02c6f28dc68f2feea-Abstract-Conference.html"
+                }
+            },
+            {
+                "title": "OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation",
+                "project": {
+                    "id": "OmniNav",
+                    "url": "https://astra-amap.github.io/omninav.github.io/"
+                },
+                "intro": "OmniNav is a unified embodied navigation framework that combines a lightweight, real-time (up to 5 Hz) continuous waypoint policy with a fast–slow planning architecture and large-scale vision-language multi-task training to robustly handle instruction-, object-, and point-goal navigation and frontier exploration, achieving state-of-the-art performance and real-world validation.",
+                "intro_zh": "OmniNav提出统一的机器人导航框架，以低延迟的连续航点策略与快慢协同规划结合多任务、通用视觉语言数据增强理解能力，在指令目标、物体目标、点目标及前沿探索任务上实现更高精度、泛化与成功率，并获真实部署验证。",
+                "arxiv": {
+                    "id": "2509.25687"
+                },
+                "github": {
+                    "repo": "amap-cvlab/OmniNav"
+                },
+                "publish": {
+                    "id": "ICLR 2026",
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad6363efb7af02f7db13d087c7e649bd-Abstract-Conference.html"
+                }
+            },
+            {
+                "title": "🧠 JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation",
+                "intro": "The first visual-language navigation agent with dual implicit memory decouples visual semantics and spatial perception and models them respectively as compact implicit neural representations.",
+                "intro_zh": "首个具备双重隐式记忆的视觉语言导航智能体，解耦视觉语义和空间感知，并分别建模为紧凑的隐式神经表示。",
+                "project": {
+                    "id": "JanusVLN",
+                    "url": "https://miv-xjtu.github.io/JanusVLN.github.io/"
+                },
+                "arxiv": {
+                    "id": "2509.22548"
+                },
+                "github": {
+                    "repo": "MIV-XJTU/JanusVLN",
+                    "stars": true
+                },
+                "modelscope": {
+                    "repo": "misstl/JanusVLN_Extra",
+                    "model": true
+                },
+                "publish": {
+                    "id": "ICLR 2026",
+                    "url": "https://openreview.net/pdf?id=RnuB0Nlbd5"
+                }
+            },
+            {
+                "title": "Seeing Space and Motion: Enhancing Latent Actions with Geometric and Dynamic Awareness for Vision-Language-Action Models",
                 "intro": "A Robust Vision-Language-Action Framework with Structural Perception and Explicit Dynamics Reasoning.",
                 "intro_zh": "融合空间结构与动态推理的视觉-语言-动作新范式。",
                 "arxiv": {
                     "id": "2509.26251"
+                },
+                "publish": {
+                    "id": "ICRA 2026",
+                    "url": "https://dblp.org/rec/conf/icra/CaiYCLCXXH26"
                 }
             }
         ]
@@ -376,6 +649,152 @@
         "intro_zh": "致力于构建动态、可交互的世界模型，用于理解、预测与生成物理一致的时空过程。通过跨模态数据建模与生成式学习，实现从感知到模拟的闭环，让AI具备理解真实世界的能力。",
         "papers": [
             {
+                "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+                "intro": "ABot-World-0.5 studies how actions change a scene and how those changes affect what happens next.",
+                "intro_zh": "ABot-World-0.5 研究动作如何改变场景，以及这些变化如何影响后续交互。",
+                "project": {
+                    "id": "ABot-World",
+                    "url": "https://amap-cvlab.github.io/ABot-World/"
+                },
+                "arxiv": {
+                    "id": "2612.05986"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-World"
+                },
+                "huggingface": {
+                    "repo": "acvlab/ABot-World-0-5-5B-Iris",
+                    "model": true
+                },
+                "modelscope": {
+                    "repo": "amap_cvlab/ABot-World-0-5-5B-Iris",
+                    "model": true
+                },
+                "demos": {
+                    "Studio": "https://abot-world.amap.com/",
+                    "Reactor": "https://go.reactor.inc/abot-halo"
+                }
+            },
+            {
+                "title": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU",
+                "intro": "ABot-World-0 generates a continuous video stream in response to user actions on a single desktop GPU.",
+                "intro_zh": "ABot-World-0 在单张消费级显卡上持续生成视频，实时响应用户的交互指令。",
+                "arxiv": {
+                    "id": "2607.19191"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-World"
+                },
+                "project": {
+                    "id": "ABot-World-0",
+                    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+                },
+                "huggingface": {
+                    "repo": "acvlab/ABot-World-0-5B-LF",
+                    "model": true
+                },
+                "modelscope": {
+                    "repo": "amap_cvlab/ABot-World-0-5B-LF",
+                    "model": true
+                },
+                "demos": {
+                    "24h": "https://amap-cvlab.github.io/abot-world-0-24h/",
+                    "Explorer-500h": "https://huggingface.co/datasets/acvlab/ABot-World-Explorer-500h"
+                }
+            },
+            {
+                "title": "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space",
+                "homepage": true,
+                "intro": "ABot-3DWorld turns text, images or video into 3D scenes that users can explore from new viewpoints.",
+                "intro_zh": "ABot-3DWorld 将文本、图像或视频转化为可从不同视角自由探索的三维场景。",
+                "project": {
+                    "id": "ABot-3DWorld",
+                    "url": "https://amap-cvlab.github.io/ABot-3DWorld/"
+                },
+                "arxiv": {
+                    "id": "2607.11673"
+                }
+            },
+            {
+                "title": "ABot-PhysWorld: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment",
+                "intro": "ABot-PhysWorld predicts how objects respond to robotic manipulation and aligns the predictions with physical interactions.",
+                "intro_zh": "ABot-PhysWorld 预测机器人操作下物体的运动，并使预测结果符合物理规律。",
+                "arxiv": {
+                    "id": "2603.23376"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-PhysWorld"
+                }
+            },
+            {
+                "title": "WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models",
+                "homepage": true,
+                "intro": "WorldRoamBench tests whether interactive worlds remain stable over long sequences of actions.",
+                "intro_zh": "WorldRoamBench 评测交互式世界模型在长时间连续操作下的稳定性。",
+                "arxiv": {
+                    "id": "2606.31672"
+                },
+                "github": {
+                    "repo": "amap-cvlab/WorldRoamBench"
+                },
+                "project": {
+                    "id": "WorldRoamBench",
+                    "url": "https://worldroam.amap.com/"
+                }
+            },
+            {
+                "title": "OneLA: Learning Many Worlds from Latent Actions",
+                "homepage": true,
+                "intro": "OneLA learns shared action representations from unlabeled videos of games, navigation, driving and robot tasks.",
+                "intro_zh": "OneLA 从游戏、导航、驾驶和机器人操作视频中学习跨场景共享的动作表示，无需人工标注动作。",
+                "arxiv": {
+                    "id": "2610.20160"
+                },
+                "project": {
+                    "id": "OneLA",
+                    "url": "https://fantasy-amap.github.io/OneLA/"
+                }
+            },
+            {
+                "title": "LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout",
+                "homepage": true,
+                "intro": "LongForcing trains world models on longer sequences of their own predictions to reduce errors that build up during generation.",
+                "intro_zh": "LongForcing 让世界模型在训练时学习修正自身长序列预测中累积的误差。",
+                "arxiv": {
+                    "id": "2610.18289"
+                },
+                "project": {
+                    "id": "LongForcing",
+                    "url": "https://fantasy-amap.github.io/LongForcing/"
+                }
+            },
+            {
+                "title": "GAD: Geometry Attention Distillation for Consistent Video Generation",
+                "homepage": true,
+                "intro": "GAD transfers geometric correspondences to a video model so it can track the same scene points as the camera moves.",
+                "intro_zh": "GAD 将几何模型学到的空间对应关系蒸馏到视频模型中，帮助模型在镜头移动时保持场景一致。",
+                "arxiv": {
+                    "id": "2610.18779"
+                },
+                "project": {
+                    "id": "GAD",
+                    "url": "https://fantasy-amap.github.io/GAD/"
+                }
+            },
+            {
+                "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+                "homepage": true,
+                "intro": "FantasyEvo learns from physical errors in generated videos to refine prompts for each video model.",
+                "intro_zh": "FantasyEvo 从生成视频中的物理错误学习如何改写提示词，使不同视频模型更准确地呈现物理过程。",
+                "arxiv": {
+                    "id": "2611.37090"
+                },
+                "project": {
+                    "id": "FantasyEvo",
+                    "url": "https://fantasy-amap.github.io/FantasyEvo/"
+                }
+            },
+            {
                 "title": "🌏 FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction",
                 "intro": "A unified world model integrating video priors and geometric grounding for synthesizing explorable and geometrically consistent 3D scenes.",
                 "intro_zh": "一个统一视频先验信息和几何3D的世界模型，能够生成几何一致的、可探索的3D场景。",
@@ -387,20 +806,55 @@
                     "url": "https://fantasy-amap.github.io/fantasy-world/"
                 },
                 "github": {
-                    "repo": "Fantasy-AMAP/fantasy-world",
-                    "not_finished": true
+                    "repo": "Fantasy-AMAP/fantasy-world"
                 },
                 "publish": {
                     "id": "ICLR 2026",
-                    "url": ""
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9500ba57161026d7f3f17f9f88d9a90-Abstract-Conference.html"
                 }
             },
             {
-                "title": "World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training",
-                "intro": "A novel framework leveraging world model as a virtual environment for VLA post training.",
-                "intro_zh": "一个新颖的以世界模型为虚拟环境的VLA后训练框架。",
+                "title": "AstraNav-World: World Model for Foresight Control and Consistency",
+                "intro": "AstraNav-World predicts future observations to guide navigation decisions.",
+                "intro_zh": "AstraNav-World 预测未来的视觉观测，辅助机器人做出导航决策。",
+                "arxiv": {
+                    "id": "2512.21714"
+                },
+                "github": {
+                    "repo": "amap-cvlab/AstraNav-World"
+                },
+                "homepage": true
+            },
+            {
+                "title": "RehearseVLA: Simulated Post-Training for VLAs with Physically-Consistent World Model",
+                "github": {
+                    "repo": "iSEE-Laboratory/RehearseVLA"
+                },
+                "intro": "RehearseVLA uses a world model to simulate robot interactions for post-training vision-language-action models.",
+                "intro_zh": "RehearseVLA 通过世界模型模拟机器人与环境的交互，用于视觉语言动作模型的后训练。",
                 "arxiv": {
                     "id": "2509.24948"
+                },
+                "publish": {
+                    "id": "CVPR 2026",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html"
+                },
+                "project": {
+                    "id": "RehearseVLA",
+                    "url": "https://isee-laboratory.github.io/world-env.github.io/"
+                }
+            },
+            {
+                "title": "MotionFirst: An Autonomous Driving World Model Driven by Residual Motion Planning and Guidance",
+                "intro": "MotionFirst guides driving scene generation with residual motion plans.",
+                "intro_zh": "MotionFirst 通过残差运动规划引导自动驾驶场景生成。",
+                "publish": {
+                    "id": "WACV 2027",
+                    "url": "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=MotionFirst"
+                },
+                "github": {
+                    "repo": "amap-cvlab/MotionFirst",
+                    "not_finished": true
                 }
             }
         ]
@@ -413,16 +867,101 @@
         "intro_zh": "探索3D世界的生成式建模与高保真重建。研究方向涵盖 Gaussian Splatting、NeRF、3D-aware diffusion 等技术，用于实现实时渲染、连续细节层次（LOD）控制与语义一致的三维场景生成。",
         "papers": [
             {
+                "title": "ABot-Earth 0.5: Generative 3D Earth Model",
+                "intro": "ABot-Earth uses satellite imagery for planetary-scale 3D reconstruction.",
+                "intro_zh": "ABot-Earth 利用卫星影像进行行星级三维重建。",
+                "project": {
+                    "id": "ABot-Earth",
+                    "url": "https://abot-earth.amap.com/"
+                },
+                "arxiv": {
+                    "id": "2606.09967"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Earth-0.5"
+                }
+            },
+            {
+                "title": "Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction",
+                "short_name": "ABot-Recon",
+                "intro": "ABot-Recon uses a fixed window of recent frames to reconstruct long video sequences as they arrive.",
+                "intro_zh": "ABot-Recon 用固定长度的局部帧序列，实时跟踪相机运动并逐步重建三维场景。",
+                "project": {
+                    "id": "ABot-Recon",
+                    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+                },
+                "arxiv": {
+                    "id": "2608.27529"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-Recon"
+                }
+            },
+            {
+                "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+                "intro": "Stable3R updates geometric references as the camera moves through a scene to reduce drift in streaming 3D reconstruction.",
+                "intro_zh": "Stable3R 在相机移动时更新几何参考，减少流式三维重建中的漂移。",
+                "arxiv": {
+                    "id": "2611.41722"
+                },
+                "publish": {
+                    "id": "NeurIPS 2026",
+                    "url": "https://neurips.cc/virtual/2026/loc/sydney/poster/154907"
+                },
+                "github": {
+                    "repo": "venite-xjc/Stable3R"
+                },
+                "project": {
+                    "id": "Stable3R",
+                    "url": "https://venite-xjc.github.io/Stable3R-page/"
+                }
+            },
+            {
+                "title": "TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation",
+                "homepage": true,
+                "intro": "TriFold arranges 3D Gaussians on three planes to learn a compact representation for reconstructing and generating scenes.",
+                "intro_zh": "TriFold 将不规则分布的三维高斯组织到三个平面上，学习用于场景重建和生成的紧凑表示。",
+                "arxiv": {
+                    "id": "2610.23050"
+                },
+                "project": {
+                    "id": "TriFold",
+                    "url": "https://fantasy-amap.github.io/TriFold/"
+                }
+            },
+            {
+                "title": "GS-Voxel: Fitting-Free Structured Latents for Large-Scale 3DGS Generation",
+                "homepage": true,
+                "intro": "GS-Voxel organizes 3D Gaussians into sparse voxels and generates large 3D scenes from satellite imagery.",
+                "intro_zh": "GS-Voxel 将三维高斯组织为稀疏体素，利用卫星影像生成大范围三维场景。",
+                "arxiv": {
+                    "id": "2608.17988"
+                }
+            },
+            {
                 "title": "🛰 Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image",
+                "project": {
+                    "id": "Sat3DGen",
+                    "url": "https://qianmingduowan.github.io/Sat3DGen_project_page/"
+                },
+                "arxiv": {
+                    "id": "2605.14984"
+                },
                 "intro": "A feed-forward generative framework for synthesizing street-view-level 3D content from a single satellite image based on a geometry-first strategy. Without requiring 3D annotations.",
                 "intro_zh": "一种基于几何优先策略的街景3D前馈式生成框架，无需3D标注，仅用单张遥感图像，通过几何优先约束统一实现高保真三维几何重建与街景视频生成。",
                 "publish": {
                     "id": "ICLR 2026",
-                    "url": ""
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html"
+                },
+                "github": {
+                    "repo": "qianmingduowan/Sat3DGen"
                 }
             },
             {
-                "title": "💠 CLoD-GS: Continuous Level-of-Detail Gaussian Splatting for Real-Time Rendering",
+                "title": "CLoD-GS: Continuous Level-of-Detail via 3D Gaussian Splatting",
+                "github": {
+                    "repo": "amap-cvlab/CLoD-GS"
+                },
                 "intro": "CLoD-GS equips 3D Gaussian Splatting with learnable distance-adaptive opacity, enabling smooth, storage-efficient, artifact-free continuous level-of-detail rendering from a single model.",
                 "intro_zh": "CLoD-GS 通过引入可学习的距离自适应透明度，为 3D 高斯喷溅表示实现单一模型内平滑、无存储冗余、无跳变伪影的连续细节层次渲染。",
                 "arxiv": {
@@ -430,11 +969,11 @@
                 },
                 "publish": {
                     "id": "ICLR 2026",
-                    "url": ""
+                    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/90134bfef0230e6ec7afa0391396490b-Abstract-Conference.html"
                 }
             },
             {
-                "title": "🧸 G3PT: Unleash the Power of Autoregressive Modeling in 3D Generative Tasks",
+                "title": "G3PT: Unleash the Power of Autoregressive Modeling in 3D Generation via Cross-Scale Querying Transformer",
                 "intro": "The first native 3D generation foundational model based on next-scale autoregression.",
                 "intro_zh": "首个基于多尺度自回归的原生 3D 生成基座大模型。",
                 "arxiv": {
@@ -446,7 +985,7 @@
                 }
             },
             {
-                "title": "🏙 Global-Guided Focal Neural Radiance Field for Large-Scale Scene Representation",
+                "title": "Global-Guided Focal Neural Radiance Field for Large-Scale Scene Rendering",
                 "intro": "GF-NeRF introduces a global-guided two-stage architecture to achieve consistent and high-fidelity large-scale scene rendering without relying on prior scene knowledge.",
                 "intro_zh": "GF-NeRF 通过全局引导的双阶段架构，实现无需先验知识的大规模场景一致且高保真渲染。",
                 "project": {
@@ -458,7 +997,10 @@
                 },
                 "publish": {
                     "id": "WACV 2025",
-                    "url": "https://ieeexplore.ieee.org/abstract/document/10943871"
+                    "url": "https://openaccess.thecvf.com/content/WACV2025/papers/Shao_Global-Guided_Focal_Neural_Radiance_Field_for_Large-Scale_Scene_Rendering_WACV_2025_paper.pdf"
+                },
+                "github": {
+                    "repo": "shaomq2187/GF-NeRF"
                 }
             },
             {
@@ -482,47 +1024,103 @@
         "icon": "🧠",
         "title": "General Deep Learning",
         "title_zh": "通用深度学习",
-        "intro": "We focus on general representation learning and model optimization as the foundation for multimodal and cross-domain AI systems. Our research includes Transformer architecture optimization, distributed training, model compression, and preference alignment (DPO, RLHF) to enhance generalization and interpretability.",
-        "intro_zh": "关注通用表示学习与模型优化，为多模态、跨任务AI系统提供统一基础。研究方向包括 Transformer架构优化、分布式训练、模型压缩 与 偏好对齐学习（DPO, RLHF），持续提升模型的泛化性与可解释性。",
+        "intro": "We study how models use visual evidence, reason about space and learn from limited supervision. Our work includes document understanding, multimodal reasoning, vision architectures and the evaluation of agents.",
+        "intro_zh": "我们研究模型如何利用视觉证据进行空间推理，以及如何从有限的标注中学习。研究涵盖文档理解、多模态推理、视觉模型架构和智能体评测。",
         "papers": [
             {
-                "title": "🎙️ A Study on the Adverse Impact of Synthetic Speech on Speech Recognition",
-                "intro": "Performance analysis and novel solution exploration for speech recognition under synthetic speech interference.",
-                "intro_zh": "合成语音干扰下，语音识别性能分析和新方案探索。",
-                "publish": {
-                    "id": "ICASSP 2024",
-                    "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10446991"
+                "title": "ABot-OCR Technical Report",
+                "homepage": true,
+                "intro": "ABot-OCR converts document images to Markdown, preserving text, formulas, tables and page structure.",
+                "intro_zh": "ABot-OCR 将文档图像转换为 Markdown，保留文字、公式、表格和页面结构。",
+                "arxiv": {
+                    "id": "2605.27978"
+                },
+                "github": {
+                    "repo": "amap-cvlab/ABot-OCR"
+                },
+                "huggingface": {
+                    "repo": "acvlab/ABot-OCR",
+                    "model": true
                 }
             },
             {
-                "title": "Doubly-Fused ViT: Fuse Information from Dual Vision Transformer Streams",
-                "intro": "DFvT introduces a doubly-fused Vision Transformer that combines efficient global context modeling with fine-grained spatial detail preservation to achieve high accuracy and efficiency.",
-                "intro_zh": "DFvT 提出一种双融合视觉Transformer架构，兼顾全局上下文建模与精细空间细节保留，在保证高效率的同时实现高精度表现。",
+                "title": "PRPO: Perception-Reinforced Policy Optimization via Token-Level Dynamic Advantage Reshaping",
+                "intro": "PRPO identifies which tokens in a reasoning sequence depend on visual evidence and gives those tokens stronger feedback during reinforcement learning.",
+                "intro_zh": "PRPO 识别推理过程中依赖视觉证据的关键词元，并在强化学习中增强对这些词元的反馈。",
+                "arxiv": {
+                    "id": "2606.08708"
+                },
+                "publish": {
+                    "id": "NeurIPS 2026",
+                    "url": "https://neurips.cc/virtual/2026/poster/154356"
+                }
+            },
+            {
+                "title": "ProSR: Process-Shaped Spatial Reasoning for Reliable Chain-of-Thought in VLMs",
+                "homepage": true,
+                "intro": "ProSR trains vision-language models to use visual evidence and keep their reasoning stable as they work through spatial questions.",
+                "intro_zh": "ProSR 在训练中约束视觉语言模型的推理过程，让模型依据图像回答空间问题，减少推理后期的偏移。",
+                "arxiv": {
+                    "id": "2605.25524"
+                }
+            },
+            {
+                "title": "VeriTrip: A Verifiable Benchmark for Travel Planning Agents over Unstructured Web Corpora",
+                "intro": "VeriTrip checks whether travel planning agents can retrieve evidence from images and text on the web and use it to build factually accurate itineraries.",
+                "intro_zh": "VeriTrip 评测旅行规划智能体能否从网页图文中检索证据，并据此制定经得起事实核查的行程。",
+                "arxiv": {
+                    "id": "2605.28683"
+                },
+                "publish": {
+                    "id": "NeurIPS 2026",
+                    "url": "https://neurips.cc/virtual/2026/poster/139167"
+                },
+                "github": {
+                    "repo": "rainy-xu/VeriTrip"
+                }
+            },
+            {
+                "title": "A Study on the Adverse Impact of Synthetic Speech on Speech Recognition",
+                "intro": "The study examines when synthetic speech can reduce the accuracy of automatic speech recognition.",
+                "intro_zh": "研究合成语音在什么情况下会降低自动语音识别的准确率。",
+                "publish": {
+                    "id": "ICASSP 2024",
+                    "url": "https://cmsworkshops.com/ICASSP2024/view_paper.php?PaperNum=2325"
+                },
+                "homepage": true
+            },
+            {
+                "title": "DPOSE: Online Keypoint-CAM Guided Inference for Driver Pose Estimation with GMM-based Balanced Sampling",
+                "intro": "DPOSE balances the distribution of driver poses during training and guides the model to focus on the image regions around body keypoints.",
+                "intro_zh": "DPOSE 在训练中平衡不同驾驶姿态的样本分布，并引导模型关注人体关键点附近的图像区域。",
+                "publish": {
+                    "id": "CVPR 2023 Workshop (Precognition)",
+                    "url": "https://openaccess.thecvf.com/content/CVPR2023W/Precognition/papers/Guo_DPOSE_Online_Keypoint-CAM_Guided_Inference_for_Driver_Pose_Estimation_With_CVPRW_2023_paper.pdf"
+                },
+                "homepage": true
+            },
+            {
+                "title": "Doubly-Fused ViT: Fuse Information from Vision Transformer Doubly with Local Representation",
+                "intro": "Doubly-Fused ViT combines global context from low-resolution self-attention with fine details from local features.",
+                "intro_zh": "Doubly-Fused ViT 融合低分辨率自注意力获取的全局信息和局部特征保留的空间细节。",
                 "publish": {
                     "id": "ECCV 2022",
                     "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136830723.pdf"
                 },
                 "github": {
                     "repo": "ginobilinie/DFvT"
-                }
+                },
+                "homepage": true
             },
             {
                 "title": "SCMT: Self-Correction Mean Teacher for Semi-supervised Object Detection",
-                "intro": "A self-correction mean teacher architecture that mitigates the impact of noisy pseudo-labels, offering a novel technological breakthrough in the field of semi-supervised object detection.",
-                "intro_zh": "一种通过自我校正的教师架构来减少噪声伪标签影响的半监督目标检测新方法。",
+                "intro": "SCMT adjusts how much each proposed region contributes to training to reduce the impact of noisy pseudo-labels in semi-supervised object detection.",
+                "intro_zh": "SCMT 动态调整候选区域在训练中的权重，减轻错误伪标签对半监督目标检测的影响。",
                 "publish": {
                     "id": "IJCAI 2022",
-                    "url": "https://www.ijcai.org/proceedings/2022/0207.pdf"
-                }
-            },
-            {
-                "title": "DPOSE: Online Keypoint-CAM Guided Inference for Driver Pose Estimation",
-                "intro": "An optimization scheme for a proprietary HPE task in DMS scenarios which involves a pose-wise hard mining strategy for distribution balance and an online keypoint-aligned Grad-CAM loss to constrain activations to semantic regions.",
-                "intro_zh": "针对DMS场景下的HPE任务，提出包含困难样本挖掘与在线关键点对齐Grad-CAM损失的优化方案。",
-                "publish": {
-                    "id": "CVPR Workshop 2023",
-                    "url": "https://openaccess.thecvf.com/content/CVPR2023W/Precognition/papers/Guo_DPOSE_Online_Keypoint-CAM_Guided_Inference_for_Driver_Pose_Estimation_With_CVPRW_2023_paper.pdf"
-                }
+                    "url": "https://ijcai.org/proceedings/2022/207"
+                },
+                "homepage": true
             }
         ]
     },

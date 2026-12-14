@@ -1,276 +1,461 @@
-<!DOCTYPE html>
-<html lang="zh">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>阿里巴巴 高德视觉技术中心</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阿里巴巴 高德视觉技术中心</title>
+  <meta name="description" content="高德视觉技术中心研究如何让机器感知物理世界、重建三维空间，并在其中自主行动。">
+  <link rel="icon" type="image/png" href="profile/assets/amap-cvlab.png">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh" href="index.zh.html">
+  <link rel="preload" href="assets/fonts/outfit.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261214">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="script.js?v=20261214"></script>
 </head>
-<body>
-    <nav>
-        <div class="logo-area">
-            <!-- 修正 Logo 路径 -->
-            <img src="profile/assets/amap-cvlab.png" alt="Logo">
-            <span>阿里巴巴 高德视觉技术中心</span>
-        </div>
-        <div class="nav-links">
-            <a href="#about">简介</a>
-            <a href="#news">动态</a>
-            <a href="#tech">技术</a>
-            <a href="https://github.com/amap-cvlab">GitHub</a>
-            <a href="index.html" class="lang-btn">English</a>
-        </div>
+<body id="top">
+  <header id="about">
+    <h1><a href="#top"><img src="profile/assets/amap-cvlab.png" width="200" height="200" alt="">阿里巴巴 高德视觉技术中心</a></h1>
+    <nav id="navigation" aria-label="主导航">
+      <a href="#projects">精选项目</a>
+      <a href="#news">精选动态</a>
+      <a href="#tech">研究方向</a>
+      <a href="https://github.com/amap-cvlab">GitHub <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </nav>
-
-    <section class="hero" id="about">
-        <h1>阿里巴巴 高德视觉技术中心</h1>
-        <div class="hero-content">
-            <p>高德视觉技术中心专注于以计算机视觉为核心的前沿研究与创新应用，致力于打造时空互联网领域的核心技术能力。<br>我们立足于现实世界与数字世界的交汇点，以AI驱动真实世界的智能化理解与生成，赋能智慧出行、生活服务与虚拟空间构建。</p>
-            <p>作为业界领航者，团队不仅在计算机视觉领域持续深耕，更将计算机视觉及AI技术应用在自主导航、高德打车、生活服务等多元化场景。<br>作为高德地图的核心技术驱动部门，我们的研究方向涵盖从感知到生成、从人本智能到世界建模的全链条技术体系，形成了六大研究领域：</p>
-            <ul><li>🗺️ <strong>地图与自动驾驶（Map & Autonomous Driving）：</strong>融合多模态感知与高精地图生成，探索空间语义理解与规则感知下的智能出行。</li><li>🕺🏻 <strong>数字人（Human-Centric AI）：</strong>构建以人为中心的AI系统，让模型理解情感、身份与行为，实现自然的视觉生成与交互。</li><li>🧭 <strong>具身智能（Embodied AI）：</strong>研究智能体在虚拟与真实世界中的感知、规划与行动，推动视觉语言与运动智能的统一。</li><li>🌐 <strong>世界模型（World Modeling）：</strong>构建动态可交互的世界建模框架，让AI具备对环境的理解、预测与生成能力。</li><li>🧊 <strong>3D生成与重建（3D Generation & Reconstruction）：</strong>聚焦三维场景的建模、渲染与生成，实现连续细节控制与真实感表达。</li><li>🧠 <strong>通用深度学习（General Deep Learning）：</strong>探索通用表征、模型优化与多模态对齐，为时空智能提供底层算法支撑。</li></ul>
-            <p>高德视觉技术中心始终站在计算机视觉研究与应用的创新高地，是高德空间智能互联网的重要技术实践者。我们相信，<strong>AI对世界的理解能力，将决定未来出行与生活的智能化水平</strong>。</p>
+    <a class="language" href="index.html" lang="en">English</a>
+    <button class="menu" hidden aria-controls="navigation" aria-expanded="false" aria-label="菜单">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
+    </button>
+  </header>
+  <main>
+    <section id="projects" aria-label="精选项目" aria-roledescription="轮播">
+      <div class="stage">
+        <article class="slide is-active" id="world">
+          <img class="scene" src="assets/covers/world.webp" alt="" fetchpriority="high">
+          <div class="copy">
+            <h2>ABot-World</h2>
+            <p>在可交互的世界里，每个动作都会影响接下来发生的事。</p>
+            <a class="visit" href="https://amap-cvlab.github.io/ABot-World/" aria-label="项目主页 · ABot-World">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article><article class="slide" id="earth" inert aria-hidden="true">
+          <img class="scene" src="assets/covers/earth.webp" alt="" fetchpriority="low">
+          <div class="copy">
+            <h2>ABot-Earth</h2>
+            <p>基于卫星影像的行星级三维重建。</p>
+            <a class="visit" href="https://abot-earth.amap.com/" aria-label="项目主页 · ABot-Earth">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article><article class="slide" id="recon" inert aria-hidden="true">
+          <img class="scene" src="assets/covers/recon.webp" alt="" fetchpriority="low">
+          <div class="copy">
+            <h2>ABot-Recon</h2>
+            <p>从连续视频中逐帧重建三维场景，还原沿途的空间结构。</p>
+            <a class="visit" href="https://amap-cvlab.github.io/ABot-Recon-html/" aria-label="项目主页 · ABot-Recon">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article><article class="slide" id="nav" inert aria-hidden="true">
+          <img class="scene" src="assets/covers/nav.webp" alt="高德途途走在城市的银杏树下" fetchpriority="low">
+          <div class="copy">
+            <h2>ABot-N</h2>
+            <p>说出目的地，机器人就能自主找路。</p>
+            <a class="visit" href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/" aria-label="项目主页 · ABot-N">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article><article class="slide" id="manip" inert aria-hidden="true">
+          <img class="scene" src="assets/covers/manip.webp" alt="" fetchpriority="low">
+          <div class="copy">
+            <h2>ABot-M</h2>
+            <p>用同一个模型协调机器人的移动与操作，让它走近目标、伸手抓取。</p>
+            <a class="visit" href="https://amap-cvlab.github.io/ABot-Manipulation/" aria-label="项目主页 · ABot-M">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article><article class="slide" id="er" inert aria-hidden="true">
+          <img class="scene" src="assets/covers/er.webp" alt="" fetchpriority="low">
+          <div class="copy">
+            <h2>ABot-ER</h2>
+            <p>让机器人看懂眼前的场景，找到目标，并规划完成任务的步骤。</p>
+            <a class="visit" href="https://amap-cvlab.github.io/ABot-ER/" aria-label="项目主页 · ABot-ER">项目主页<svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+        <div class="carousel-nav">
+          <div class="choices" role="group" aria-label="选择项目">
+            <a href="https://amap-cvlab.github.io/ABot-World/" aria-controls="world" aria-label="ABot-World" class="choice is-active">
+              <span>ABot-</span>World</a><a href="https://abot-earth.amap.com/" aria-controls="earth" aria-label="ABot-Earth" class="choice">
+              <span>ABot-</span>Earth</a><a href="https://amap-cvlab.github.io/ABot-Recon-html/" aria-controls="recon" aria-label="ABot-Recon" class="choice">
+              <span>ABot-</span>Recon</a><a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/" aria-controls="nav" aria-label="ABot-N" class="choice">
+              <span>ABot-</span>N</a><a href="https://amap-cvlab.github.io/ABot-Manipulation/" aria-controls="manip" aria-label="ABot-M" class="choice">
+              <span>ABot-</span>M</a><a href="https://amap-cvlab.github.io/ABot-ER/" aria-controls="er" aria-label="ABot-ER" class="choice">
+              <span>ABot-</span>ER</a>
+          </div>
+          <div class="controls" hidden>
+            <button class="rotate" data-play="自动轮播" data-pause="暂停轮播">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M7 3v18M17 3v18"/><path class="play" d="M5 2 21 12 5 22Z"/></svg>
+            </button>
+            <button class="previous" aria-label="上一个项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-9-9 9 9-9 9"/></svg></button>
+            <button class="next" aria-label="下一个项目"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-9-9 9 9-9 9"/></svg></button>
+          </div>
         </div>
+      </div>
+      <div class="status" role="status"></div>
     </section>
-
-    <div class="container">
-        <section id="news" style="margin-bottom: 4rem;">
-            <h2 class="section-title">最新动态</h2>
-            <ul class="news-list"><li>🏛 <strong>2026年1月</strong> – 我们非常高兴地宣布，团队共有 <strong>7 篇论文</strong> 被 ICLR 2026 接收，展示了我们在地图与自动驾驶 (<strong><a href="https://wallelwan.github.io/OMA-MAT/" target="_blank">Online Navigation Refinement</a></strong>)、具身智能 (<strong><a href="https://miv-xjtu.github.io/JanusVLN.github.io/" target="_blank">JanusVLN</a></strong>, <strong><a href="https://ce-nav.github.io/" target="_blank">CE-Nav</a></strong>, <strong><a href="https://arxiv.org/abs/2509.25687" target="_blank">OmniNav</a></strong>)、世界模型 (<strong><a href="https://fantasy-amap.github.io/fantasy-world/" target="_blank">FantasyWorld</a></strong>) 以及 3D 生成 (<strong>Sat3DGen</strong>, <strong>CLoD-GS</strong>) 领域的最新突破。</li><li>📢 <strong>2026年01月</strong> – 我们正式开源了 <a href="https://fantasy-amap.github.io/fantasy-vln/" target="_blank"><strong>FantasyVLN</strong></a> 的训练和推理代码及模型权重。</li><li>🏆 <strong>2025年12月</strong> - <a href="https://fantasy-amap.github.io/fantasy-world/" target="_blank"><strong>FantasyWorld</strong></a> 在<strong>斯坦福李飞飞教授团队</strong>发布的 <a href="https://huggingface.co/spaces/Howieeeee/WorldScore_Leaderboard" target="_blank"><strong>WorldScore</strong></a> 评测中斩获<strong>第一名</strong>，验证了我们的技术路线。</li><li>🏛 <strong>2025年11月</strong> – 我们共有 <strong>5 篇论文</strong> 入选 AAAI 2026，包括 1 篇 Oral，涵盖自动驾驶(<a href="https://arxiv.org/abs/2509.22262" target="_blank"><strong>UniMapGen</strong></a> (<em>Oral</em>), <a href="https://miv-xjtu.github.io/PriorDrive/" target="_blank"><strong>PriorDrive</strong></a>, <a href="https://miv-xjtu.github.io/PAMR/" target="_blank"><strong>PAMR</strong></a>)、以及来自我们 <a href="https://fantasy-amap.github.io/" target="_blank"><strong>Fantasy AIGC Family</strong></a> 的视频生成与数字人：<a href="https://fantasy-amap.github.io/fantasy-talking2/" target="_blank"><strong>FantasyTalking2</strong></a>, <a href="https://fantasy-amap.github.io/fantasy-hsi/" target="_blank"><strong>FantasyHSI</strong></a></li><li>🏛 <strong>2025年09月</strong> – 我们的论文 <a href="https://miv-xjtu.github.io/FSDrive.github.io/" target="_blank"><strong>FutureSightDrive</strong></a> 被 NeurIPS 2025 接收，并选为 Spotlight。</li><li>🏛 <strong>2025年07月</strong> – 我们的论文 <a href="https://arxiv.org/pdf/2504.04842" target="_blank"><strong>FantasyTalking</strong></a> 被 ACM MM 2025 接收。</li><li>🏛 <strong>2025年06月</strong> – 我们的论文 <a href="https://arxiv.org/pdf/2507.04822v1" target="_blank"><strong>SeqGrowGraph</strong></a> 被 ICCV 2025 接收。</li><li>📢 <strong>2025年05月</strong> – 我们发布了 <a href="https://miv-xjtu.github.io/FSDrive.github.io/" target="_blank"><strong>FSDrive</strong></a> 的完整项目。</li><li>🏛 <strong>2025年04月</strong> – 我们的论文 <a href="https://arxiv.org/abs/2409.06322" target="_blank"><strong>G3PT</strong></a> 被 IJCAI 2025 接收。</li><li>📢 <strong>2025年04月</strong> – 我们发布了 <a href="https://fantasy-amap.github.io/fantasy-talking/" target="_blank"><strong>FantasyTalking</strong></a>、<a href="https://fantasy-amap.github.io/fantasy-id/" target="_blank"><strong>FantasyID</strong></a> 的推理代码和模型权重。</li></ul>
-        </section>
-
-        <section id="tech">
-            <h2 class="section-title">公开技术</h2>
-            
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🗺️</div>
-                <div class="domain-title">地图与自动驾驶</div>
-            </div>
-            <div class="domain-intro">融合感知、地图与决策的核心技术，推动高精地图、自动驾驶感知与时空智能的深度融合。团队聚焦于构建下一代 3D 地图引擎、交通规则理解与场景级行为建模，让 AI 在真实城市道路中具备空间理解与可解释决策能力。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🛣 Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps</div>
-                    <div class="paper-desc">首个在线导航细化基准，提出路径感知Transformer将标准地图与在线感知关联，并统一了全局拓扑与实时几何信息，从而实现了低成本的车道级导航。</div>
-                    <div class="badge-container"><a href="https://wallelwan.github.io/OMA-MAT/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2507.07487" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/WallelWan/OMA-MAT" target="_blank" class="badge badge-github" data-github-repo="WallelWan/OMA-MAT"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🚘 FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving</div>
-                    <div class="paper-desc">在自动驾驶方向首次提出一种时空思维链的推理方法，提出了视觉生成与理解统一的预训练范式，允许模型可视化地思考，基于当前观察和预测的未来世界进行轨迹规划。</div>
-                    <div class="badge-container"><a href="https://miv-xjtu.github.io/FSDrive.github.io/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://neurips.cc/virtual/2025/poster/116" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> NeurIPS 2025 (Spotlight)</a><a href="https://arxiv.org/abs/2505.17685" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/MIV-XJTU/FSDrive" target="_blank" class="badge badge-github" data-github-repo="MIV-XJTU/FSDrive"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🗺 UniMapGen: A Generative Frameworkfor Large-Scale Map Construction from Multi-modal Data</div>
-                    <div class="paper-desc">一个生成式统一框架，可以通过自回归方式从多模态输入中生成平滑且拓扑一致的矢量化地图，实现可扩展的、对遮挡具有鲁棒性的大规模城市地图构建，同时无需昂贵的现场数据采集。</div>
-                    <div class="badge-container"><a href="https://amap-cvlab.github.io/UniMapGen/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/pdf/2509.22262" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> AAAI 2026 (Oral)</a><a href="https://arxiv.org/abs/2509.22262" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/amap-cvlab/UniMapGen" target="_blank" class="badge badge-github" data-github-repo="amap-cvlab/UniMapGen"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🛣️ PriorDrive: Enhancing Online HD Mapping with Unified Vector Priors</div>
-                    <div class="paper-desc">首个能够统一编码并融合多种矢量化先验地图（如SD地图、过期HD地图、历史地图），以增强在线高精地图构建的框架。</div>
-                    <div class="badge-container"><a href="https://miv-xjtu.github.io/PriorDrive/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2409.05352" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> AAAI 2026</a><a href="https://arxiv.org/abs/2409.05352" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/MIV-XJTU/PriorDrive" target="_blank" class="badge badge-github" data-github-repo="MIV-XJTU/PriorDrive"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🚥 Persistent Autoregressive Mapping with Traffic Rules for Autonomous Driving</div>
-                    <div class="paper-desc">本文提出一种融合几何与规则的生成式联合推理范式（PAMR），它以自回归方式统一构建车道向量与持久化交通规则，赋予车辆跨越长时序的场景记忆与规则遵循能力。</div>
-                    <div class="badge-container"><a href="https://miv-xjtu.github.io/PAMR/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2509.22756" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/MIV-XJTU/PAMR" target="_blank" class="badge badge-github" data-github-repo="MIV-XJTU/PAMR"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">📑 SeqGrowGraph: Learning Lane Topology as a Chain of Graph Expansions</div>
-                    <div class="paper-desc">一种以增量式构建邻接矩阵过程重新阐释车道网学习的生成框架。</div>
-                    <div class="badge-container"><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_SeqGrowGraph_Learning_Lane_Topology_as_a_Chain_of_Graph_Expansions_ICCV_2025_paper.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICCV 2025</a><a href="https://arxiv.org/abs/2507.04822v1" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🚗 Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map</div>
-                    <div class="paper-desc">交通标志中的车道级交通规则理解与绑路评测基准及多模态解决方案。</div>
-                    <div class="badge-container"><a href="https://miv-xjtu.github.io/MapDR/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chang_Driving_by_the_Rules_A_Benchmark_for_Integrating_Traffic_Sign_CVPR_2025_paper.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> CVPR 2025 (Highlight)</a><a href="https://arxiv.org/abs/2410.23780" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            </div></div>
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🕺🏻</div>
-                <div class="domain-title">数字人</div>
-            </div>
-            <div class="domain-intro">以生成式AI为核心，探索数字人从“被驱动”到“自主行动”的进化。团队提出 <a href="https://github.com/Fantasy-AMAP" target="_blank">Fantasy AIGC 系列模型</a>，覆盖表情驱动、语音驱动、身份保持与动作生成，实现情感丰富、身份一致、物理合理的高保真数字人视频生成。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🗣️ FantasyTalking: Realistic Talking Portrait Generation via Coherent Motion Synthesis</div>
-                    <div class="paper-desc">首个基于 Wan 的高保真音频驱动虚拟人系统，通过双阶段音视对齐与可控运动调制，实现动态场景下面部表情、唇动与身体姿态的精准同步。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-talking/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://dl.acm.org/doi/10.1145/3746027.3755217" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ACM MM 2025</a><a href="https://arxiv.org/abs/2504.04842" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-talking" target="_blank" class="badge badge-github" data-github-repo="Fantasy-AMAP/fantasy-talking"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a><a href="https://huggingface.co/acvlab/FantasyTalking" target="_blank" class="badge badge-huggingface"><i class="fas fa-face-smile"></i> HuggingFace</a><a href="https://modelscope.cn/models/amap_cvlab/FantasyTalking" target="_blank" class="badge badge-modelscope"><i class="fas fa-cube"></i> ModelScope</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🎙️ FantasyTalking2: Timestep-Layer Adaptive Preference Optimization for Audio-Driven Portrait Animation</div>
-                    <div class="paper-desc">一种新颖的“时间步-网络层”自适应多专家偏好优化(TLPO)方法，在口型一致、动作自然、视觉效果三个维度上提升了音频驱动数字人动画的质量。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-talking2/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://doi.org/10.48550/arXiv.2508.11255" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> AAAI 2026</a><a href="https://arxiv.org/abs/2508.11255v1" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-talking2" target="_blank" class="badge badge-github" ><i class="fab fa-github"></i> Coming Soon</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🗿 FantasyHSI: Video-Generation-Centric 4D Human Synthesis In Any Scene through A Graph-based Multi-Agent Framework</div>
-                    <div class="paper-desc">一种基于图结构的多智能体框架，将视频生成与三维世界动态相融合，使数字人具备感知、规划与自主行动的能力，从而在技术层面上成为连接人与世界的统一“感知–行动”推理桥梁。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-hsi/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://doi.org/10.48550/arXiv.2509.01232" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> AAAI 2026</a><a href="https://arxiv.org/abs/2509.01232" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-hsi" target="_blank" class="badge badge-github" ><i class="fab fa-github"></i> Coming Soon</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🤡 FantasyPortrait: Enhancing Multi-Character Portrait Animation with Expression-Augmented Diffusion Transformers</div>
-                    <div class="paper-desc">一种全新的表情驱动视频生成方法，将情绪增强学习与掩码交叉注意力相结合，可在单人或多人肖像场景中生成高质量且富有表现力的动画。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-portrait/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2507.12956" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-portrait" target="_blank" class="badge badge-github" data-github-repo="Fantasy-AMAP/fantasy-portrait"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🆔 FantasyID: Face Knowledge Enhanced ID-Preserving Video Generation</div>
-                    <div class="paper-desc">以3D面部先验、多视角增强以及层感知注入的提升运动场景下的ID保持视频生成框架。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-id/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2502.13995" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-id" target="_blank" class="badge badge-github" data-github-repo="Fantasy-AMAP/fantasy-id"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a><a href="https://huggingface.co/acvlab/FantasyID" target="_blank" class="badge badge-huggingface"><i class="fas fa-face-smile"></i> HuggingFace</a><a href="https://modelscope.cn/models/amap_cvlab/FantasyID" target="_blank" class="badge badge-modelscope"><i class="fas fa-cube"></i> ModelScope</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">💃🏻 HumanRig: Learning Automatic Rigging for Humanoid Characters in Animation</div>
-                    <div class="paper-desc">首个面向3D生成数字人的自动绑骨数据集以及基于变换器的端到端自动绑骨算法。</div>
-                    <div class="badge-container"><a href="https://c8241998.github.io/HumanRig/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chu_HumanRig_Learning_Automatic_Rigging_for_Humanoid_Character_in_a_Large_CVPR_2025_paper.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> CVPR 2025 (Highlight)</a><a href="https://arxiv.org/abs/2412.02317" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/c8241998/HumanRig" target="_blank" class="badge badge-github" data-github-repo="c8241998/HumanRig"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a><a href="https://huggingface.co/jellyczd/HumanRig" target="_blank" class="badge badge-huggingface"><i class="fas fa-face-smile"></i> HuggingFace</a></div>
-                </div>
-            </div></div>
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🧭</div>
-                <div class="domain-title">具身智能</div>
-            </div>
-            <div class="domain-intro">研究智能体在虚拟与物理环境中的感知、思考与行动机制。通过视觉语言模型与强化学习的结合，构建可在三维空间中感知环境、规划目标、执行任务的具身智能体，为机器人与虚拟人提供统一的认知框架。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🧠 JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation</div>
-                    <div class="paper-desc">首个具备双重隐式记忆的视觉语言导航智能体，解耦视觉语义和空间感知，并分别建模为紧凑的隐式神经表示。</div>
-                    <div class="badge-container"><a href="https://miv-xjtu.github.io/JanusVLN.github.io/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2509.22548" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/MIV-XJTU/JanusVLN" target="_blank" class="badge badge-github" data-github-repo="MIV-XJTU/JanusVLN"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a><a href="https://modelscope.cn/models/misstl/JanusVLN_Extra" target="_blank" class="badge badge-modelscope"><i class="fas fa-cube"></i> ModelScope</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation</div>
-                    <div class="paper-desc">一个新颖的跨具身实体的局部导航框架，可用作一脑多形、可插拔的快系统。</div>
-                    <div class="badge-container"><a href="https://ce-nav.github.io/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2509.23203" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/amap-cvlab/CE-Nav" target="_blank" class="badge badge-github" data-github-repo="amap-cvlab/CE-Nav"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation</div>
-                    <div class="paper-desc">OmniNav提出统一的机器人导航框架，以低延迟的连续航点策略与快慢协同规划结合多任务、通用视觉语言数据增强理解能力，在指令目标、物体目标、点目标及前沿探索任务上实现更高精度、泛化与成功率，并获真实部署验证。</div>
-                    <div class="badge-container"><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2509.25687" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/amap-cvlab/OmniNav" target="_blank" class="badge badge-github" data-github-repo="amap-cvlab/OmniNav"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🕵🏻‍♂️ FantasyVLN: Unified Multimodal Chain-of-Thought Reasoning for Vision-and-Language Navigation</div>
-                    <div class="paper-desc">一个统一的多模态链式思维推理框架，通过将世界模型的推演能力内化到 VLN 架构中，基于自然语言指令和视觉观察，实现高效且精确的导航。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-vln/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2601.13976" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-vln" target="_blank" class="badge badge-github" data-github-repo="Fantasy-AMAP/fantasy-vln"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a><a href="https://huggingface.co/acvlab/FantasyVLN" target="_blank" class="badge badge-huggingface"><i class="fas fa-face-smile"></i> HuggingFace</a><a href="https://modelscope.cn/models/amap_cvlab/FantasyVLN" target="_blank" class="badge badge-modelscope"><i class="fas fa-cube"></i> ModelScope</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">Seeing Space and Motion: Enhancing Latent Actions with Spatial and Dynamic Awareness for VLA</div>
-                    <div class="paper-desc">融合空间结构与动态推理的视觉-语言-动作新范式。</div>
-                    <div class="badge-container"><a href="https://arxiv.org/abs/2509.26251" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            </div></div>
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🌐</div>
-                <div class="domain-title">世界模型</div>
-            </div>
-            <div class="domain-intro">致力于构建动态、可交互的世界模型，用于理解、预测与生成物理一致的时空过程。通过跨模态数据建模与生成式学习，实现从感知到模拟的闭环，让AI具备理解真实世界的能力。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🌏 FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction</div>
-                    <div class="paper-desc">一个统一视频先验信息和几何3D的世界模型，能够生成几何一致的、可探索的3D场景。</div>
-                    <div class="badge-container"><a href="https://fantasy-amap.github.io/fantasy-world/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2509.21657" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/Fantasy-AMAP/fantasy-world" target="_blank" class="badge badge-github" ><i class="fab fa-github"></i> Coming Soon</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training</div>
-                    <div class="paper-desc">一个新颖的以世界模型为虚拟环境的VLA后训练框架。</div>
-                    <div class="badge-container"><a href="https://arxiv.org/abs/2509.24948" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            </div></div>
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🧊</div>
-                <div class="domain-title">3D生成与重建</div>
-            </div>
-            <div class="domain-intro">探索3D世界的生成式建模与高保真重建。研究方向涵盖 Gaussian Splatting、NeRF、3D-aware diffusion 等技术，用于实现实时渲染、连续细节层次（LOD）控制与语义一致的三维场景生成。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🛰 Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image</div>
-                    <div class="paper-desc">一种基于几何优先策略的街景3D前馈式生成框架，无需3D标注，仅用单张遥感图像，通过几何优先约束统一实现高保真三维几何重建与街景视频生成。</div>
-                    <div class="badge-container"><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">💠 CLoD-GS: Continuous Level-of-Detail Gaussian Splatting for Real-Time Rendering</div>
-                    <div class="paper-desc">CLoD-GS 通过引入可学习的距离自适应透明度，为 3D 高斯喷溅表示实现单一模型内平滑、无存储冗余、无跳变伪影的连续细节层次渲染。</div>
-                    <div class="badge-container"><a href="" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICLR 2026</a><a href="https://arxiv.org/abs/2510.09997" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🧸 G3PT: Unleash the Power of Autoregressive Modeling in 3D Generative Tasks</div>
-                    <div class="paper-desc">首个基于多尺度自回归的原生 3D 生成基座大模型。</div>
-                    <div class="badge-container"><a href="https://www.ijcai.org/proceedings/2025/262" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> IJCAI 2025</a><a href="https://arxiv.org/abs/2409.06322" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🏙 Global-Guided Focal Neural Radiance Field for Large-Scale Scene Representation</div>
-                    <div class="paper-desc">GF-NeRF 通过全局引导的双阶段架构，实现无需先验知识的大规模场景一致且高保真渲染。</div>
-                    <div class="badge-container"><a href="https://shaomq2187.github.io/GF-NeRF/" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://ieeexplore.ieee.org/abstract/document/10943871" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> WACV 2025</a><a href="https://arxiv.org/abs/2403.12839" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">🎨 MVPainter: Accurate and Detailed 3D Texture Generation via Multi-View Diffusion with Geometric Control</div>
-                    <div class="paper-desc">基于几何控制的多视角扩散模型，从单张参考图像生成高精度、细节丰富且几何一致的3D纹理及PBR材质。</div>
-                    <div class="badge-container"><a href="https://amap-cvlab.github.io/MV-Painter" target="_blank" class="badge badge-project"><i class="fas fa-globe"></i> Project</a><a href="https://arxiv.org/abs/2505.12635" target="_blank" class="badge badge-arxiv"><i class="fas fa-file-pdf"></i> arXiv</a><a href="https://github.com/amap-cvlab/MV-Painter" target="_blank" class="badge badge-github" data-github-repo="amap-cvlab/MV-Painter"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            </div></div>
-        <div class="domain-block">
-            <div class="domain-header">
-                <div class="domain-icon">🧠</div>
-                <div class="domain-title">通用深度学习</div>
-            </div>
-            <div class="domain-intro">关注通用表示学习与模型优化，为多模态、跨任务AI系统提供统一基础。研究方向包括 Transformer架构优化、分布式训练、模型压缩 与 偏好对齐学习（DPO, RLHF），持续提升模型的泛化性与可解释性。</div>
-            <div class="papers-grid">
-        
-                <div class="paper-card">
-                    <div class="paper-title">🎙️ A Study on the Adverse Impact of Synthetic Speech on Speech Recognition</div>
-                    <div class="paper-desc">合成语音干扰下，语音识别性能分析和新方案探索。</div>
-                    <div class="badge-container"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10446991" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ICASSP 2024</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">Doubly-Fused ViT: Fuse Information from Dual Vision Transformer Streams</div>
-                    <div class="paper-desc">DFvT 提出一种双融合视觉Transformer架构，兼顾全局上下文建模与精细空间细节保留，在保证高效率的同时实现高精度表现。</div>
-                    <div class="badge-container"><a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136830723.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> ECCV 2022</a><a href="https://github.com/ginobilinie/DFvT" target="_blank" class="badge badge-github" data-github-repo="ginobilinie/DFvT"><i class="fab fa-github"></i> Code<span class="star-suffix" style="display:none"> (<span class="star-count"></span> <i class="fas fa-star"></i>)</span></a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">SCMT: Self-Correction Mean Teacher for Semi-supervised Object Detection</div>
-                    <div class="paper-desc">一种通过自我校正的教师架构来减少噪声伪标签影响的半监督目标检测新方法。</div>
-                    <div class="badge-container"><a href="https://www.ijcai.org/proceedings/2022/0207.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> IJCAI 2022</a></div>
-                </div>
-            
-                <div class="paper-card">
-                    <div class="paper-title">DPOSE: Online Keypoint-CAM Guided Inference for Driver Pose Estimation</div>
-                    <div class="paper-desc">针对DMS场景下的HPE任务，提出包含困难样本挖掘与在线关键点对齐Grad-CAM损失的优化方案。</div>
-                    <div class="badge-container"><a href="https://openaccess.thecvf.com/content/CVPR2023W/Precognition/papers/Guo_DPOSE_Online_Keypoint-CAM_Guided_Inference_for_Driver_Pose_Estimation_With_CVPRW_2023_paper.pdf" target="_blank" class="badge badge-publish"><i class="fas fa-landmark"></i> CVPR Workshop 2023</a></div>
-                </div>
-            </div></div>
-        </section>
-    </div>
-
-    <footer>
-        <p>© 2026 阿里巴巴 高德视觉技术中心. 保留所有权利。</p>
-        <div style="margin-top: 20px;"><a href="https://mapmyvisitors.com/web/1c15e" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=wQjV7K6tiWOnmLQP6EHW6Nts04cNKhPIGb7ZB3X_WcI&cl=ffffff" /></a></div>
-    </footer>
-    <script src="script.js"></script>
+    <section class="chapter" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">精选动态</h2>
+      <div>
+        <ul class="highlights"><li><a href="https://amap-cvlab.github.io/ABot-World/">
+          <time datetime="2026-12-04">2026年12月4日</time>
+          <span><strong>ABot-World-0.5</strong> Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://abot-earth.amap.com/">
+          <time datetime="2026-06-08">2026年6月8日</time>
+          <span><strong>ABot-Earth 0.5</strong> 发布行星级三维重建模型，可在线探索由卫星影像重建的地貌和建筑。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/">
+          <time datetime="2026-07-15">2026年7月15日</time>
+          <span><strong>ABot-N1</strong> 开放 ABotN-Bench，评测机器人能否根据坐标、地点名或物体名称找到目标。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/">
+          <time datetime="2026-07-21">2026年7月21日</time>
+          <span><strong>ABot-M0.5</strong> 开源移动操作模型的推理代码、权重及 LIBERO 和 RoboCasa365 评测工具。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li></ul>
+        <details class="history">
+          <summary>全部动态 (116)<span aria-hidden="true"></span></summary>
+          <div class="years" role="group" aria-label="按年份筛选" hidden>
+            <button data-year="" aria-pressed="true">全部</button><button data-year="2026" aria-pressed="false">2026</button><button data-year="2025" aria-pressed="false">2025</button>
+          </div>
+          <ul class="timeline" tabindex="0" aria-label="历史动态"><li><a href="https://amap-cvlab.github.io/ABot-World/">
+          <time datetime="2026-12-04">2026年12月4日</time>
+          <span><strong>ABot-World-0.5</strong> Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://venite-xjc.github.io/Stable3R-page/">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <span><strong>Stable3R</strong> 开源流式三维重建代码与预训练权重，论文入选 NeurIPS 2026。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/FantasyEvo/">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <span><strong>FantasyEvo</strong> 公开研究论文，利用生成视频中的物理错误改进提示词。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://worldroam.amap.com/">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <span><strong>WorldRoamBench</strong> 发布长时稳定性评测工具与排行榜，追踪世界模型在持续交互中的变化。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://go.reactor.inc/abot-halo">
+          <time datetime="2026-11-25">2026年11月25日</time>
+          <span><strong>ABot-World-0.5</strong> Halo-30B 上线 Reactor，支持实时交互和音画同步生成。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <span><strong>ABot-World-0.5</strong> 发布 Iris-5B 和 Iris-BiT，开放六个交互示例与 Studio 在线体验。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://meituan-longcat.github.io/WBench/#leaderboard">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <span><strong>ABot-World-0.5</strong> Halo-30B 在当期 WBench 导航评测中获综合分（84.8）与物理性得分（74.2）双项第一。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-ER/">
+          <time datetime="2026-10-19">2026年10月19日</time>
+          <span><strong>ABot-ER</strong> 在 Hugging Face 公开具身推理模型和数据。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/TriFold/">
+          <time datetime="2026-10-16">2026年10月16日</time>
+          <span><strong>TriFold</strong> 发布三维场景生成研究，用三个平面表征不规则分布的三维高斯。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-ER/">
+          <time datetime="2026-10-14">2026年10月14日</time>
+          <span><strong>ABot-ER</strong> 开放训练与评测代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Recon-html/">
+          <time datetime="2026-10-14">2026年10月14日</time>
+          <span><strong>ABot-Recon</strong> 新增点云视频和俯视图，展示长序列重建结果。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/OneLA/">
+          <time datetime="2026-10-14">2026年10月14日</time>
+          <span><strong>OneLA</strong> 发布跨游戏、驾驶、导航和机器人操作的潜在动作学习研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-ER/">
+          <time datetime="2026-10-13">2026年10月13日</time>
+          <span><strong>ABot-ER</strong> 发布统一具身推理技术报告，介绍数据与模型如何协同改进。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/LongForcing/">
+          <time datetime="2026-10-13">2026年10月13日</time>
+          <span><strong>LongForcing</strong> 公开长时世界推演研究，探索如何减轻长视频中的误差累积。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/GAD/">
+          <time datetime="2026-10-13">2026年10月13日</time>
+          <span><strong>GAD</strong> 发布几何注意力蒸馏研究，改善镜头运动时的场景一致性。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Recon-html/">
+          <time datetime="2026-09-25">2026年9月25日</time>
+          <span><strong>ABot-Recon</strong> 开放微调脚本，支持 18 个数据源。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Recon-html/">
+          <time datetime="2026-09-16">2026年9月16日</time>
+          <span><strong>ABot-Recon</strong> 完成对爱芯元智 AX650N 神经网络处理器的适配。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/omninav.github.io/">
+          <time datetime="2026-09-11">2026年9月11日</time>
+          <span><strong>OmniNav</strong> 发布面向 R2R、RxR 和 OVON 的流匹配模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://abot-earth.amap.com/">
+          <time datetime="2026-09-10">2026年9月10日</time>
+          <span><strong>ABot-Earth 0.7</strong> 在线地球更新建筑细节，修复地面空洞，改善不同缩放级别的切换。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">
+          <time datetime="2026-09-08">2026年9月8日</time>
+          <span><strong>ABot-World-0</strong> 在 Docker Hub 和阿里云容器镜像服务发布运行环境镜像。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://venite-xjc.github.io/Stable3R-page/">
+          <time datetime="2026-09">2026年9月</time>
+          <span><strong>Stable3R</strong> 流式三维重建论文获 NeurIPS 2026 录用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Recon-html/">
+          <time datetime="2026-08-31">2026年8月31日</time>
+          <span><strong>ABot-Recon</strong> 上线 Hugging Face 交互演示。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Recon-html/">
+          <time datetime="2026-08-27">2026年8月27日</time>
+          <span><strong>ABot-Recon</strong> 发布流式三维重建技术报告，研究局部上下文对长序列重建的作用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://arxiv.org/abs/2608.17988">
+          <time datetime="2026-08-18">2026年8月18日</time>
+          <span><strong>GS-Voxel</strong> 公开利用卫星影像生成大规模三维高斯场景的研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/UniMapGen/">
+          <time datetime="2026-08-17">2026年8月17日</time>
+          <span><strong>UniMapGen</strong> 开放大规模地图生成的推理和评测代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/JanusVLN.github.io/">
+          <time datetime="2026-08-17">2026年8月17日</time>
+          <span><strong>JanusVLN</strong> 补充 Conda 环境配置和 Docker 部署教程。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/abot-world-0-24h/">
+          <time datetime="2026-08-15">2026年8月15日</time>
+          <span><strong>ABot-World-0</strong> 公开 24 小时不间断的交互式世界推演演示。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://ce-nav.github.io/">
+          <time datetime="2026-08-11">2026年8月11日</time>
+          <span><strong>CE-Nav</strong> 开放模仿学习与强化学习训练代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-eai.github.io/SocialNav/">
+          <time datetime="2026-08-11">2026年8月11日</time>
+          <span><strong>SocialNav</strong> 公开适配 Qwen2-VL 和 Qwen2.5-VL 的动作专家模型。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://huggingface.co/datasets/acvlab/ABot-World-Explorer-500h">
+          <time datetime="2026-08-03">2026年8月3日</time>
+          <span><strong>ABot-World-0</strong> 在 Hugging Face 与 ModelScope 发布 Explorer-500h 数据集，包含 500 小时带动作标注的交互视频。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">
+          <time datetime="2026-07-22">2026年7月22日</time>
+          <span><strong>ABot-World-0</strong> 发布技术报告，介绍如何在单张消费级显卡上持续进行交互式世界推演。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/">
+          <time datetime="2026-07-21">2026年7月21日</time>
+          <span><strong>ABot-M0.5</strong> 开源移动操作模型的推理代码、权重及 LIBERO 和 RoboCasa365 评测工具。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://arxiv.org/abs/2607.10350">
+          <time datetime="2026-07-21">2026年7月21日</time>
+          <span><strong>ABot-AgentOS</strong> 项目页上线，展示机器人如何在多次任务之间保留多模态记忆。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/">
+          <time datetime="2026-07-15">2026年7月15日</time>
+          <span><strong>ABot-N1</strong> 开放 ABotN-Bench，评测机器人能否根据坐标、地点名或物体名称找到目标。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-3DWorld/">
+          <time datetime="2026-07-13">2026年7月13日</time>
+          <span><strong>ABot-3DWorld 0</strong> 发布通用三维世界模型，支持从文字、图片或视频生成可自由探索的场景。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">
+          <time datetime="2026-07-13">2026年7月13日</time>
+          <span><strong>ABot-World-0</strong> 上线 Reactor，开放实时交互体验。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/">
+          <time datetime="2026-07-11">2026年7月11日</time>
+          <span><strong>ABot-N1</strong> 发布视觉语言导航基础模型技术报告，介绍室内外导航能力与评测方法。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://arxiv.org/abs/2607.10350">
+          <time datetime="2026-07-11">2026年7月11日</time>
+          <span><strong>ABot-AgentOS</strong> 发布通用机器人智能体操作系统技术报告，介绍长期多模态记忆机制。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">
+          <time datetime="2026-07-10">2026年7月10日</time>
+          <span><strong>ABot-World-0</strong> 公布 500 小时交互视频训练数据的开源计划。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">
+          <time datetime="2026-07-09">2026年7月9日</time>
+          <span><strong>ABot-World-0</strong> 开源 5B-LF 因果模型、推理代码和本地 Gradio 演示，推出 ABot World Studio。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/">
+          <time datetime="2026-07-01">2026年7月1日</time>
+          <span><strong>ABot-M0.5</strong> 发布移动操作世界动作模型技术报告，统一建模机器人移动与物体操作。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://aclanthology.org/2026.acl-long.332/">
+          <time datetime="2026-07">2026年7月</time>
+          <span><strong>Reasoning Over Space</strong> 地理空间推理与下一兴趣点推荐研究发表于 ACL 2026。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-M0.6-for-Robocasa365">
+          <time datetime="2026-06-26">2026年6月26日</time>
+          <span><strong>ABot-M0.6</strong> 公开 RoboCasa365 评测工具。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://abot-earth.amap.com/">
+          <time datetime="2026-06-08">2026年6月8日</time>
+          <span><strong>ABot-Earth 0.5</strong> 发布行星级三维重建模型，可在线探索由卫星影像重建的地貌和建筑。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html">
+          <time datetime="2026-06-01">2026年6月1日</time>
+          <span><strong>ABot-M0</strong> 接入 RLinf，支持通过 PPO 进行强化学习训练。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-eai.github.io/SocialNav/">
+          <time datetime="2026-06">2026年6月</time>
+          <span><strong>CVPR 2026</strong> SocialNav 入选口头报告并获最佳论文提名，AstraNav-Memory、FantasyVLN 和 NavForesee 同期发表。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://isee-laboratory.github.io/world-env.github.io/">
+          <time datetime="2026-06">2026年6月</time>
+          <span><strong>RehearseVLA</strong> 发表于 CVPR 2026，利用物理一致的世界模型为机器人操作策略提供模拟训练环境。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-Explorer">
+          <time datetime="2026-06">2026年6月</time>
+          <span><strong>IROS 2026</strong> ABot-Explorer 和 AsyncShield 两篇论文入选口头报告。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://dblp.org/rec/conf/icra/CaiYCLCXXH26">
+          <time datetime="2026-06">2026年6月</time>
+          <span><strong>Seeing Space and Motion</strong> 几何与运动感知的潜在动作学习研究发表于 ICRA 2026。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-OCR">
+          <time datetime="2026-05-29">2026年5月29日</time>
+          <span><strong>ABot-OCR</strong> 发布技术报告、模型权重与文字识别推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://qianmingduowan.github.io/Sat3DGen_project_page/">
+          <time datetime="2026-05-15">2026年5月15日</time>
+          <span><strong>Sat3DGen</strong> 公开从卫星影像重建街道级三维场景的论文。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://qianmingduowan.github.io/Sat3DGen_project_page/">
+          <time datetime="2026-04-27">2026年4月27日</time>
+          <span><strong>Sat3DGen</strong> 开源代码、数据和模型权重，上线交互演示。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://dblp.org/rec/conf/iros/YangCGWXSWLX26">
+          <time datetime="2026-04-27">2026年4月27日</time>
+          <span><strong>AsyncShield</strong> 发布云端导航模型与机器人端异步协作的研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-Explorer">
+          <time datetime="2026-04-21">2026年4月21日</time>
+          <span><strong>ABot-Explorer</strong> 发布自主探索研究，介绍机器人如何边探索边构建场景图。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://www.alibabagroup.com/en-US/document-1985777930214572032">
+          <time datetime="2026-04-19">2026年4月19日</time>
+          <span><strong>高德途途</strong> 高德首款四足具身机器人公开亮相，现场演示引导服务。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-Explorer">
+          <time datetime="2026-04-15">2026年4月15日</time>
+          <span><strong>ABot-Explorer</strong> 项目仓库加入探索智能体与评测脚本。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-Claw">
+          <time datetime="2026-04-11">2026年4月11日</time>
+          <span><strong>ABot-Claw</strong> 公开研究报告，介绍跨任务积累经验与多机器人协作。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-PhysWorld">
+          <time datetime="2026-04">2026年4月</time>
+          <span><strong>ABot-PhysWorld</strong> 开放动作到视频的训练与推理代码，以及直接偏好优化工具。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/Reasoning-Over-Space">
+          <time datetime="2026-04">2026年4月</time>
+          <span><strong>Reasoning Over Space</strong> 公开下一兴趣点推荐代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-PhysWorld">
+          <time datetime="2026-04">2026年4月</time>
+          <span><strong>ABot-PhysWorld</strong> 登顶当月 WorldArena 榜单，并获 CVPR 2026 GigaBrain 挑战赛世界模型赛道第二名。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-Claw">
+          <time datetime="2026-03-31">2026年3月31日</time>
+          <span><strong>ABot-Claw</strong> 仓库加入多机器人协作代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html">
+          <time datetime="2026-03-27">2026年3月27日</time>
+          <span><strong>ABot-M0</strong> 开放训练代码、模型权重与训练数据。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-PhysWorld">
+          <time datetime="2026-03-24">2026年3月24日</time>
+          <span><strong>ABot-PhysWorld</strong> 发布物理对齐的机器人操作世界模型技术报告。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-eai.github.io/SocialNav/">
+          <time datetime="2026-03-23">2026年3月23日</time>
+          <span><strong>SocialNav</strong> 发布面向人群环境的机器人导航模型。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://ce-nav.github.io/">
+          <time datetime="2026-03-17">2026年3月17日</time>
+          <span><strong>CE-Nav</strong> 更新跨机器人导航模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/ABot-PhysWorld">
+          <time datetime="2026-03">2026年3月</time>
+          <span><strong>ABot-PhysWorld</strong> 开放推理、监督微调、数据与 EZS-Bench 评测工具。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html">
+          <time datetime="2026-02-27">2026年2月27日</time>
+          <span><strong>ABot-M0</strong> 开放模型权重与机器人操作推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://wallelwan.github.io/OMA-MAT/">
+          <time datetime="2026-02-27">2026年2月27日</time>
+          <span><strong>OMA-MAT</strong> 发布在线导航细化模型和数据集。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N0/">
+          <time datetime="2026-02-12">2026年2月12日</time>
+          <span><strong>ABot-N0</strong> 发布多任务具身导航基础模型技术报告。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/omninav.github.io/">
+          <time datetime="2026-02-12">2026年2月12日</time>
+          <span><strong>OmniNav</strong> 发布开放词汇目标导航模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html">
+          <time datetime="2026-02-11">2026年2月11日</time>
+          <span><strong>ABot-M0</strong> 发布机器人操作基础模型技术报告，介绍动作流形学习。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-world/">
+          <time datetime="2026-02">2026年2月</time>
+          <span><strong>FantasyWorld</strong> 开放三维一致性世界模型的推理代码与模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-vln/">
+          <time datetime="2026-02">2026年2月</time>
+          <span><strong>CVPR 2026</strong> FantasyVLN、SocialNav、AstraNav-Memory 和 NavForesee 等导航论文获录用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/AstraNav-World">
+          <time datetime="2026-01-21">2026年1月21日</time>
+          <span><strong>AstraNav-World</strong> 公开用于前瞻导航的世界模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/AstraNav-Memory.github.io/">
+          <time datetime="2026-01-20">2026年1月20日</time>
+          <span><strong>AstraNav-Memory</strong> 发布多组长时导航记忆模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://www.alibabagroup.com/en-US/document-1945578421555822592">
+          <time datetime="2026-01-07">2026年1月7日</time>
+          <span><strong>高德飞行街景</strong> 高德发布 AI 驱动的飞行街景，支持从空中视角浏览城市。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-vln/">
+          <time datetime="2026-01">2026年1月</time>
+          <span><strong>FantasyVLN</strong> 开源视觉语言导航模型的训练代码、推理代码和权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="#tech">
+          <time datetime="2026-01">2026年1月</time>
+          <span><strong>ICLR 2026</strong> 七篇论文获录用，分别为Online Navigation Refinement、JanusVLN、CE-Nav、OmniNav、FantasyWorld、Sat3DGen、CLoD-GS。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-9-9 9 9-9 9"/></svg></a></li><li><a href="https://astra-amap.github.io/AstraNav-Memory.github.io/">
+          <time datetime="2025-12-30">2025年12月30日</time>
+          <span><strong>AstraNav-Memory</strong> 开放长时记忆模型的训练和推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/omninav.github.io/">
+          <time datetime="2025-12-30">2025年12月30日</time>
+          <span><strong>OmniNav</strong> 新增开放词汇目标导航的快慢双系统联合推理。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/AstraNav-World">
+          <time datetime="2025-12-29">2025年12月29日</time>
+          <span><strong>AstraNav-World</strong> 发布前瞻导航世界模型与 Action Former 推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-world/">
+          <time datetime="2025-12-28">2025年12月28日</time>
+          <span><strong>FantasyWorld</strong> 0.1 版本以 78.55 分位列当期 WorldScore-Static 三维场景榜首。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/omninav.github.io/">
+          <time datetime="2025-12-13">2025年12月13日</time>
+          <span><strong>OmniNav</strong> 公开导航模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://astra-amap.github.io/omninav.github.io/">
+          <time datetime="2025-12-11">2025年12月11日</time>
+          <span><strong>OmniNav</strong> 公开训练代码和纯视觉导航推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/JanusVLN.github.io/">
+          <time datetime="2025-11-06">2025年11月6日</time>
+          <span><strong>JanusVLN</strong> 更新 Extra 模型权重，修正早期版本。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/UniMapGen/">
+          <time datetime="2025-11">2025年11月</time>
+          <span><strong>AAAI 2026</strong> 五篇论文获录用。UniMapGen 入选口头报告，另四篇为 PriorDrive、PAMR、FantasyTalking2 和 FantasyHSI。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/PAMR/">
+          <time datetime="2025-11">2025年11月</time>
+          <span><strong>PAMR</strong> 公开融合交通规则的自回归地图构建代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/PriorDrive/">
+          <time datetime="2025-11">2025年11月</time>
+          <span><strong>PriorDrive</strong> 公开利用先验地图增强在线高精地图构建的代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://ce-nav.github.io/">
+          <time datetime="2025-10-21">2025年10月21日</time>
+          <span><strong>CE-Nav</strong> 仓库加入跨机器人导航推理代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/JanusVLN.github.io/">
+          <time datetime="2025-10-18">2025年10月18日</time>
+          <span><strong>JanusVLN</strong> 仓库加入视觉语言导航训练与评测脚本。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/amap-cvlab/CLoD-GS">
+          <time datetime="2025-10">2025年10月</time>
+          <span><strong>CLoD-GS</strong> 开源支持连续细节层次的三维高斯渲染代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/MIV-XJTU/SeqGrowGraph">
+          <time datetime="2025-10">2025年10月</time>
+          <span><strong>SeqGrowGraph</strong> 开放车道拓扑图生成代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-world/">
+          <time datetime="2025-09-25">2025年9月25日</time>
+          <span><strong>FantasyWorld</strong> 发布联合预测视频和三维几何的世界模型论文。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/FSDrive.github.io/">
+          <time datetime="2025-09-19">2025年9月19日</time>
+          <span><strong>FutureSightDrive</strong> 入选 NeurIPS 2025 Spotlight，研究视觉推演如何辅助自动驾驶决策。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-hsi/">
+          <time datetime="2025-09-01">2025年9月1日</time>
+          <span><strong>FantasyHSI</strong> 发布基于视频生成的四维人与场景交互研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking2/">
+          <time datetime="2025-08-15">2025年8月15日</time>
+          <span><strong>FantasyTalking2</strong> 发布音频驱动人像动画的新一代模型论文。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-portrait/">
+          <time datetime="2025-08-14">2025年8月14日</time>
+          <span><strong>FantasyPortrait</strong> 接入 ComfyUI-Wan 工作流。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-portrait/">
+          <time datetime="2025-08-12">2025年8月12日</time>
+          <span><strong>FantasyPortrait</strong> 公开推理代码、模型权重和数据集。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-portrait/">
+          <time datetime="2025-07-17">2025年7月17日</time>
+          <span><strong>FantasyPortrait</strong> 发布多人表情驱动人像动画研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking/">
+          <time datetime="2025-07-07">2025年7月7日</time>
+          <span><strong>FantasyTalking</strong> 发布人像视频生成使用指南。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking/">
+          <time datetime="2025-07-05">2025年7月5日</time>
+          <span><strong>FantasyTalking</strong> 音频驱动人像视频生成论文获 ACM MM 2025 录用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://github.com/MIV-XJTU/SeqGrowGraph">
+          <time datetime="2025-06-26">2025年6月26日</time>
+          <span><strong>SeqGrowGraph</strong> 车道拓扑学习论文获 ICCV 2025 录用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/FSDrive.github.io/">
+          <time datetime="2025-06-17">2025年6月17日</time>
+          <span><strong>FutureSightDrive</strong> 开放训练与评测代码。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://c8241998.github.io/HumanRig/">
+          <time datetime="2025-06">2025年6月</time>
+          <span><strong>HumanRig</strong> 人形角色自动绑定研究入选 CVPR 2025 Highlight。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/FSDrive.github.io/">
+          <time datetime="2025-05-23">2025年5月23日</time>
+          <span><strong>FutureSightDrive</strong> 发布 FSDrive 项目，展示时空世界模型在自动驾驶中的应用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://amap-cvlab.github.io/MV-Painter">
+          <time datetime="2025-04-30">2025年4月30日</time>
+          <span><strong>MVPainter</strong> 开放三维纹理生成的训练与推理代码及模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://www.ijcai.org/proceedings/2025/262">
+          <time datetime="2025-04-29">2025年4月29日</time>
+          <span><strong>G3PT</strong> 自回归三维生成论文获 IJCAI 2025 录用。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking/">
+          <time datetime="2025-04-29">2025年4月29日</time>
+          <span><strong>FantasyTalking</strong> 接入 ComfyUI-Wan，支持通过节点工作流生成人像视频。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/MapDR/">
+          <time datetime="2025-04-29">2025年4月29日</time>
+          <span><strong>MapDR</strong> 开放 RuleVLM 推理代码与适配器权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking/">
+          <time datetime="2025-04-28">2025年4月28日</time>
+          <span><strong>FantasyTalking</strong> 开放人像视频生成的推理代码和模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-id/">
+          <time datetime="2025-04-24">2025年4月24日</time>
+          <span><strong>FantasyID</strong> 开放身份保持视频生成的推理代码与模型权重。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-talking/">
+          <time datetime="2025-04-07">2025年4月7日</time>
+          <span><strong>FantasyTalking</strong> 公开从音频和单张人像生成说话视频的论文。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/MapDR/">
+          <time datetime="2025-04-04">2025年4月4日</time>
+          <span><strong>MapDR</strong> 交通标志与驾驶规则评测研究入选 CVPR 2025 Highlight。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://miv-xjtu.github.io/MapDR/">
+          <time datetime="2025-03">2025年3月</time>
+          <span><strong>MapDR</strong> 公开交通标志与驾驶规则评测数据集。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://shaomq2187.github.io/GF-NeRF/">
+          <time datetime="2025-03">2025年3月</time>
+          <span><strong>GF-NeRF</strong> 大规模场景渲染研究发表于 WACV 2025。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li><li><a href="https://fantasy-amap.github.io/fantasy-id/">
+          <time datetime="2025-02-19">2025年2月19日</time>
+          <span><strong>FantasyID</strong> 发布身份保持视频生成研究。</span><svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li></ul>
+        </details>
+      </div>
+    </section>
+    <section class="chapter" id="tech" aria-labelledby="research-title">
+      <div class="intro">
+        <h2 id="research-title">研究方向</h2>
+        <p>高德视觉技术中心研究如何让机器感知物理世界、重建三维空间，并在其中自主行动。</p>
+        <figure>
+          <video controls muted loop playsinline preload="none" width="960" height="540"
+            aria-label="机械臂操作与户外导航"
+            poster="assets/abot-world-preview.webp" src="assets/abot-world-preview.mp4"></video>
+          <figcaption><a href="https://amap-cvlab.github.io/ABot-World/">ABot-World-0.5 演示视频 <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+      </div>
+      <div class="areas">
+        <details>
+          <summary>世界模型<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>ABot-World-0.5: Reliable Physical Intelligence via Scaling</span><div> <a href="https://arxiv.org/abs/2612.05986">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-World/">主页</a> <a href="https://github.com/amap-cvlab/ABot-World">代码</a> <a href="https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris">Hugging Face</a> <a href="https://modelscope.cn/models/amap_cvlab/ABot-World-0-5-5B-Iris">ModelScope</a> <a href="https://abot-world.amap.com/">Studio</a> <a href="https://go.reactor.inc/abot-halo">Reactor</a></div></li>
+<li><span>ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU</span><div> <a href="https://arxiv.org/abs/2607.19191">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html">主页</a> <a href="https://github.com/amap-cvlab/ABot-World">代码</a> <a href="https://huggingface.co/acvlab/ABot-World-0-5B-LF">Hugging Face</a> <a href="https://modelscope.cn/models/amap_cvlab/ABot-World-0-5B-LF">ModelScope</a> <a href="https://amap-cvlab.github.io/abot-world-0-24h/">24h</a> <a href="https://huggingface.co/datasets/acvlab/ABot-World-Explorer-500h">Explorer-500h</a></div></li>
+<li><span>ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space</span><div> <a href="https://arxiv.org/abs/2607.11673">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-3DWorld/">主页</a></div></li>
+<li><span>ABot-PhysWorld: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment</span><div> <a href="https://arxiv.org/abs/2603.23376">arXiv</a> <a href="https://github.com/amap-cvlab/ABot-PhysWorld">代码</a></div></li>
+<li><span>WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models</span><div> <a href="https://arxiv.org/abs/2606.31672">arXiv</a> <a href="https://worldroam.amap.com/">主页</a> <a href="https://github.com/amap-cvlab/WorldRoamBench">代码</a></div></li>
+<li><span>OneLA: Learning Many Worlds from Latent Actions</span><div> <a href="https://arxiv.org/abs/2610.20160">arXiv</a> <a href="https://fantasy-amap.github.io/OneLA/">主页</a></div></li>
+<li><span>LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout</span><div> <a href="https://arxiv.org/abs/2610.18289">arXiv</a> <a href="https://fantasy-amap.github.io/LongForcing/">主页</a></div></li>
+<li><span>GAD: Geometry Attention Distillation for Consistent Video Generation</span><div> <a href="https://arxiv.org/abs/2610.18779">arXiv</a> <a href="https://fantasy-amap.github.io/GAD/">主页</a></div></li>
+<li><span>FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</span><div> <a href="https://arxiv.org/abs/2611.37090">arXiv</a> <a href="https://fantasy-amap.github.io/FantasyEvo/">主页</a></div></li>
+<li><span>FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9500ba57161026d7f3f17f9f88d9a90-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2509.21657">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-world/">主页</a> <a href="https://github.com/Fantasy-AMAP/fantasy-world">代码</a></div></li>
+<li><span>AstraNav-World: World Model for Foresight Control and Consistency</span><div> <a href="https://arxiv.org/abs/2512.21714">arXiv</a> <a href="https://github.com/amap-cvlab/AstraNav-World">代码</a></div></li>
+<li><span>RehearseVLA: Simulated Post-Training for VLAs with Physically-Consistent World Model</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html">CVPR 2026</a> <a href="https://arxiv.org/abs/2509.24948">arXiv</a> <a href="https://isee-laboratory.github.io/world-env.github.io/">主页</a> <a href="https://github.com/iSEE-Laboratory/RehearseVLA">代码</a></div></li>
+<li><span>MotionFirst: An Autonomous Driving World Model Driven by Residual Motion Planning and Guidance</span><div><a class="venue" href="https://wacv.thecvf.com/Conferences/2027/AcceptedPapers#:~:text=MotionFirst">WACV 2027</a> </div></li></ul>
+        </details>
+<details>
+          <summary>3D生成与重建<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>ABot-Earth 0.5: Generative 3D Earth Model</span><div> <a href="https://arxiv.org/abs/2606.09967">arXiv</a> <a href="https://abot-earth.amap.com/">主页</a> <a href="https://github.com/amap-cvlab/ABot-Earth-0.5">代码</a></div></li>
+<li><span>ABot-Recon · Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction</span><div> <a href="https://arxiv.org/abs/2608.27529">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-Recon-html/">主页</a> <a href="https://github.com/amap-cvlab/ABot-Recon">代码</a></div></li>
+<li><span>Stable3R: Streaming 3D Reconstruction with Stable Geometric References</span><div><a class="venue" href="https://neurips.cc/virtual/2026/loc/sydney/poster/154907">NeurIPS 2026</a> <a href="https://arxiv.org/abs/2611.41722">arXiv</a> <a href="https://venite-xjc.github.io/Stable3R-page/">主页</a> <a href="https://github.com/venite-xjc/Stable3R">代码</a></div></li>
+<li><span>TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation</span><div> <a href="https://arxiv.org/abs/2610.23050">arXiv</a> <a href="https://fantasy-amap.github.io/TriFold/">主页</a></div></li>
+<li><span>GS-Voxel: Fitting-Free Structured Latents for Large-Scale 3DGS Generation</span><div> <a href="https://arxiv.org/abs/2608.17988">arXiv</a></div></li>
+<li><span>Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2605.14984">arXiv</a> <a href="https://qianmingduowan.github.io/Sat3DGen_project_page/">主页</a> <a href="https://github.com/qianmingduowan/Sat3DGen">代码</a></div></li>
+<li><span>CLoD-GS: Continuous Level-of-Detail via 3D Gaussian Splatting</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/90134bfef0230e6ec7afa0391396490b-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2510.09997">arXiv</a> <a href="https://github.com/amap-cvlab/CLoD-GS">代码</a></div></li>
+<li><span>G3PT: Unleash the Power of Autoregressive Modeling in 3D Generation via Cross-Scale Querying Transformer</span><div><a class="venue" href="https://www.ijcai.org/proceedings/2025/262">IJCAI 2025</a> <a href="https://arxiv.org/abs/2409.06322">arXiv</a></div></li>
+<li><span>Global-Guided Focal Neural Radiance Field for Large-Scale Scene Rendering</span><div><a class="venue" href="https://openaccess.thecvf.com/content/WACV2025/papers/Shao_Global-Guided_Focal_Neural_Radiance_Field_for_Large-Scale_Scene_Rendering_WACV_2025_paper.pdf">WACV 2025</a> <a href="https://arxiv.org/abs/2403.12839">arXiv</a> <a href="https://shaomq2187.github.io/GF-NeRF/">主页</a> <a href="https://github.com/shaomq2187/GF-NeRF">代码</a></div></li>
+<li><span>MVPainter: Accurate and Detailed 3D Texture Generation via Multi-View Diffusion with Geometric Control</span><div> <a href="https://arxiv.org/abs/2505.12635">arXiv</a> <a href="https://amap-cvlab.github.io/MV-Painter">主页</a> <a href="https://github.com/amap-cvlab/MV-Painter">代码</a></div></li></ul>
+        </details>
+<details>
+          <summary>具身智能<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution</span><div> <a href="https://arxiv.org/abs/2610.18355">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-ER/">主页</a> <a href="https://github.com/amap-cvlab/ABot-ER">代码</a></div></li>
+<li><span>ABot-N1: Toward a General Visual Language Navigation Foundation Model</span><div> <a href="https://arxiv.org/abs/2607.10383">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/">主页</a> <a href="https://github.com/amap-cvlab/ABot-Navigation">代码</a></div></li>
+<li><span>ABot-N0: Technical Report on the VLA Foundation Model for Versatile Embodied Navigation</span><div> <a href="https://arxiv.org/abs/2602.11598">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-Navigation/ABot-N0/">主页</a> <a href="https://github.com/amap-cvlab/ABot-Navigation">代码</a></div></li>
+<li><span>ABot-M0.5: Unified Mobility-and-Manipulation World Action Model</span><div> <a href="https://arxiv.org/abs/2607.00678">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-Manipulation/">主页</a> <a href="https://github.com/amap-cvlab/ABot-Manipulation">代码</a></div></li>
+<li><span>ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning</span><div> <a href="https://arxiv.org/abs/2602.11236">arXiv</a> <a href="https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html">主页</a> <a href="https://github.com/amap-cvlab/ABot-Manipulation">代码</a></div></li>
+<li><span>ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory</span><div> <a href="https://arxiv.org/abs/2607.10350">arXiv</a></div></li>
+<li><span>ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents</span><div> <a href="https://arxiv.org/abs/2604.10096">arXiv</a> <a href="https://github.com/amap-cvlab/ABot-Claw">代码</a></div></li>
+<li><span>ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models</span><div><a class="venue" href="https://neurips.cc/virtual/2026/poster/152511">NeurIPS 2026</a> <a href="https://arxiv.org/abs/2605.10819">arXiv</a> <a href="https://github.com/Mark-zjtang/ALAM">代码</a></div></li>
+<li><span>ABot-Explorer · Explore Like Humans: Autonomous Exploration with Online SG-Memo Construction for Embodied Agents</span><div><a class="venue" href="https://doi.org/10.1109/IROS61738.2026.11777620">IROS 2026 (Oral)</a> <a href="https://arxiv.org/abs/2604.19034">arXiv</a> <a href="https://github.com/amap-cvlab/ABot-Explorer">代码</a></div></li>
+<li><span>AsyncShield: A Plug-and-Play Edge Adapter for Asynchronous Cloud-based VLA Navigation</span><div><a class="venue" href="https://dblp.org/rec/conf/iros/YangCGWXSWLX26">IROS 2026 (Oral)</a> <a href="https://arxiv.org/abs/2604.24086">arXiv</a></div></li>
+<li><span>SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.html">CVPR 2026 (Oral, Best Paper Candidate)</a> <a href="https://arxiv.org/abs/2511.21135">arXiv</a> <a href="https://amap-eai.github.io/SocialNav/">主页</a> <a href="https://github.com/AMAP-EAI/SocialNav">代码</a></div></li>
+<li><span>AstraNav-Memory: Contexts Compression for Long Memory</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html">CVPR 2026</a> <a href="https://arxiv.org/abs/2512.21627">arXiv</a> <a href="https://astra-amap.github.io/AstraNav-Memory.github.io/">主页</a> <a href="https://github.com/amap-cvlab/AstraNav-Memory">代码</a></div></li>
+<li><span>NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_NavForesee_A_Unified_Vision-Language_World_Model_for_Hierarchical_Planning_and_CVPR_2026_paper.html">CVPR 2026</a> <a href="https://arxiv.org/abs/2512.01550">arXiv</a></div></li>
+<li><span>FantasyVLN: Unified Multimodal Chain-of-Thought Reasoning for Vision-and-Language Navigation</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.pdf">CVPR 2026</a> <a href="https://arxiv.org/abs/2601.13976">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-vln/">主页</a> <a href="https://github.com/Fantasy-AMAP/fantasy-vln">代码</a> <a href="https://huggingface.co/acvlab/FantasyVLN">Hugging Face</a> <a href="https://modelscope.cn/models/amap_cvlab/FantasyVLN">ModelScope</a></div></li>
+<li><span>CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/514bdfb12b318ad02c6f28dc68f2feea-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2509.23203">arXiv</a> <a href="https://ce-nav.github.io/">主页</a> <a href="https://github.com/amap-cvlab/CE-Nav">代码</a></div></li>
+<li><span>OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad6363efb7af02f7db13d087c7e649bd-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2509.25687">arXiv</a> <a href="https://astra-amap.github.io/omninav.github.io/">主页</a> <a href="https://github.com/amap-cvlab/OmniNav">代码</a></div></li>
+<li><span>JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation</span><div><a class="venue" href="https://openreview.net/pdf?id=RnuB0Nlbd5">ICLR 2026</a> <a href="https://arxiv.org/abs/2509.22548">arXiv</a> <a href="https://miv-xjtu.github.io/JanusVLN.github.io/">主页</a> <a href="https://github.com/MIV-XJTU/JanusVLN">代码</a> <a href="https://modelscope.cn/models/misstl/JanusVLN_Extra">ModelScope</a></div></li>
+<li><span>Seeing Space and Motion: Enhancing Latent Actions with Geometric and Dynamic Awareness for Vision-Language-Action Models</span><div><a class="venue" href="https://dblp.org/rec/conf/icra/CaiYCLCXXH26">ICRA 2026</a> <a href="https://arxiv.org/abs/2509.26251">arXiv</a></div></li></ul>
+        </details>
+<details>
+          <summary>地图与自动驾驶<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>Why Users Go There: World Knowledge-Augmented Generative Next POI Recommendation</span><div><a class="venue" href="https://aclanthology.org/2026.emnlp-main.2217/">EMNLP 2026</a> <a href="https://arxiv.org/abs/2605.11807">arXiv</a></div></li>
+<li><span>Reasoning Over Space: Enabling Geographic Reasoning for LLM-Based Generative Next POI Recommendation</span><div><a class="venue" href="https://aclanthology.org/2026.acl-long.332/">ACL 2026</a> <a href="https://arxiv.org/abs/2601.04562">arXiv</a> <a href="https://github.com/amap-cvlab/Reasoning-Over-Space">代码</a></div></li>
+<li><span>AMap: Distilling Future Priors for Ahead-Aware Online HD Map Construction</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.pdf">CVPR 2026</a> <a href="https://arxiv.org/abs/2512.19150">arXiv</a> <a href="https://buaa-rickyli.github.io/AMap/">主页</a></div></li>
+<li><span>MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html">CVPR 2026</a> <a href="https://arxiv.org/abs/2602.21952">arXiv</a> <a href="https://github.com/hotdogcheesewhite/MindDriver">代码</a> <a href="https://huggingface.co/zhangthu/minddrive">Hugging Face</a></div></li>
+<li><span>Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps</span><div><a class="venue" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/884baf65392170763b27c914087bde01-Abstract-Conference.html">ICLR 2026</a> <a href="https://arxiv.org/abs/2507.07487">arXiv</a> <a href="https://wallelwan.github.io/OMA-MAT/">主页</a> <a href="https://github.com/WallelWan/OMA-MAT">代码</a></div></li>
+<li><span>FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving</span><div><a class="venue" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/61466f2c7a87edfa5898665c70af0e90-Abstract-Conference.html">NeurIPS 2025 (Spotlight)</a> <a href="https://arxiv.org/abs/2505.17685">arXiv</a> <a href="https://miv-xjtu.github.io/FSDrive.github.io/">主页</a> <a href="https://github.com/MIV-XJTU/FSDrive">代码</a></div></li>
+<li><span>UniMapGen: A Generative Framework for Large-Scale Map Construction from Multi-modal Data</span><div><a class="venue" href="https://doi.org/10.1609/aaai.v40i15.38219">AAAI 2026 (Oral)</a> <a href="https://arxiv.org/abs/2509.22262">arXiv</a> <a href="https://amap-cvlab.github.io/UniMapGen/">主页</a> <a href="https://github.com/amap-cvlab/UniMapGen">代码</a></div></li>
+<li><span>PriorDrive: Enhancing Online HD Mapping with Unified Vector Priors</span><div><a class="venue" href="https://doi.org/10.1609/aaai.v40i15.38223">AAAI 2026</a> <a href="https://arxiv.org/abs/2409.05352">arXiv</a> <a href="https://miv-xjtu.github.io/PriorDrive/">主页</a> <a href="https://github.com/MIV-XJTU/PriorDrive">代码</a></div></li>
+<li><span>Persistent Autoregressive Mapping with Traffic Rules for Autonomous Driving</span><div><a class="venue" href="https://doi.org/10.1609/aaai.v40i9.37619">AAAI 2026</a> <a href="https://arxiv.org/abs/2509.22756">arXiv</a> <a href="https://miv-xjtu.github.io/PAMR/">主页</a> <a href="https://github.com/MIV-XJTU/PAMR">代码</a></div></li>
+<li><span>SeqGrowGraph: Learning Lane Topology as a Chain of Graph Expansions</span><div><a class="venue" href="https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_SeqGrowGraph_Learning_Lane_Topology_as_a_Chain_of_Graph_Expansions_ICCV_2025_paper.pdf">ICCV 2025</a> <a href="https://arxiv.org/abs/2507.04822">arXiv</a> <a href="https://github.com/MIV-XJTU/SeqGrowGraph">代码</a></div></li>
+<li><span>Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chang_Driving_by_the_Rules_A_Benchmark_for_Integrating_Traffic_Sign_CVPR_2025_paper.pdf">CVPR 2025 (Highlight)</a> <a href="https://arxiv.org/abs/2410.23780">arXiv</a> <a href="https://miv-xjtu.github.io/MapDR/">主页</a> <a href="https://github.com/MIV-XJTU/MapDR">代码</a></div></li></ul>
+        </details>
+<details>
+          <summary>数字人<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>FantasyTalking: Realistic Talking Portrait Generation via Coherent Motion Synthesis</span><div><a class="venue" href="https://dl.acm.org/doi/10.1145/3746027.3755217">ACM MM 2025</a> <a href="https://arxiv.org/abs/2504.04842">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-talking/">主页</a> <a href="https://github.com/Fantasy-AMAP/fantasy-talking">代码</a> <a href="https://huggingface.co/acvlab/FantasyTalking">Hugging Face</a> <a href="https://modelscope.cn/models/amap_cvlab/FantasyTalking">ModelScope</a></div></li>
+<li><span>FantasyTalking2: Timestep-Layer Adaptive Preference Optimization for Audio-Driven Portrait Animation</span><div><a class="venue" href="https://doi.org/10.1609/aaai.v40i12.37962">AAAI 2026</a> <a href="https://arxiv.org/abs/2508.11255">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-talking2/">主页</a></div></li>
+<li><span>FantasyHSI: Video-Generation-Centric 4D Human Synthesis In Any Scene through A Graph-based Multi-Agent Framework</span><div><a class="venue" href="https://doi.org/10.1609/aaai.v40i10.37758">AAAI 2026</a> <a href="https://arxiv.org/abs/2509.01232">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-hsi/">主页</a></div></li>
+<li><span>FantasyPortrait: Enhancing Multi-Character Portrait Animation with Expression-Augmented Diffusion Transformers</span><div> <a href="https://arxiv.org/abs/2507.12956">arXiv</a> <a href="https://fantasy-amap.github.io/fantasy-portrait/">主页</a> <a href="https://github.com/Fantasy-AMAP/fantasy-portrait">代码</a></div></li>
+<li><span>HumanRig: Learning Automatic Rigging for Humanoid Character in a Large Scale Dataset</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chu_HumanRig_Learning_Automatic_Rigging_for_Humanoid_Character_in_a_Large_CVPR_2025_paper.pdf">CVPR 2025 (Highlight)</a> <a href="https://arxiv.org/abs/2412.02317">arXiv</a> <a href="https://c8241998.github.io/HumanRig/">主页</a> <a href="https://github.com/c8241998/HumanRig">代码</a> <a href="https://huggingface.co/datasets/jellyczd/HumanRig">Hugging Face</a></div></li></ul>
+        </details>
+<details>
+          <summary>通用深度学习<span aria-hidden="true"></span></summary>
+          <ul class="papers"><li><span>ABot-OCR Technical Report</span><div> <a href="https://arxiv.org/abs/2605.27978">arXiv</a> <a href="https://github.com/amap-cvlab/ABot-OCR">代码</a> <a href="https://huggingface.co/acvlab/ABot-OCR">Hugging Face</a></div></li>
+<li><span>PRPO: Perception-Reinforced Policy Optimization via Token-Level Dynamic Advantage Reshaping</span><div><a class="venue" href="https://neurips.cc/virtual/2026/poster/154356">NeurIPS 2026</a> <a href="https://arxiv.org/abs/2606.08708">arXiv</a></div></li>
+<li><span>ProSR: Process-Shaped Spatial Reasoning for Reliable Chain-of-Thought in VLMs</span><div> <a href="https://arxiv.org/abs/2605.25524">arXiv</a></div></li>
+<li><span>VeriTrip: A Verifiable Benchmark for Travel Planning Agents over Unstructured Web Corpora</span><div><a class="venue" href="https://neurips.cc/virtual/2026/poster/139167">NeurIPS 2026</a> <a href="https://arxiv.org/abs/2605.28683">arXiv</a> <a href="https://github.com/rainy-xu/VeriTrip">代码</a></div></li>
+<li><span>A Study on the Adverse Impact of Synthetic Speech on Speech Recognition</span><div><a class="venue" href="https://cmsworkshops.com/ICASSP2024/view_paper.php?PaperNum=2325">ICASSP 2024</a> </div></li>
+<li><span>DPOSE: Online Keypoint-CAM Guided Inference for Driver Pose Estimation with GMM-based Balanced Sampling</span><div><a class="venue" href="https://openaccess.thecvf.com/content/CVPR2023W/Precognition/papers/Guo_DPOSE_Online_Keypoint-CAM_Guided_Inference_for_Driver_Pose_Estimation_With_CVPRW_2023_paper.pdf">CVPR 2023 Workshop (Precognition)</a> </div></li>
+<li><span>Doubly-Fused ViT: Fuse Information from Vision Transformer Doubly with Local Representation</span><div><a class="venue" href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136830723.pdf">ECCV 2022</a> <a href="https://github.com/ginobilinie/DFvT">代码</a></div></li>
+<li><span>SCMT: Self-Correction Mean Teacher for Semi-supervised Object Detection</span><div><a class="venue" href="https://ijcai.org/proceedings/2022/207">IJCAI 2022</a> </div></li></ul>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer id="footer">
+    <span>© 2026 阿里巴巴 高德视觉技术中心
+      <a class="visitor-map" href="https://mapmyvisitors.com/web/1c15e" data-counter="https://mapmyvisitors.com/map.png?d=wQjV7K6tiWOnmLQP6EHW6Nts04cNKhPIGb7ZB3X_WcI&amp;cl=ffffff"
+         title="访客地图" aria-label="访客地图" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>
+        </svg>
+      </a>
+    </span>
+    <a href="#top">返回顶部<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-9-9 9 9-9 9"/></svg></a>
+  </footer>
 </body>
 </html>

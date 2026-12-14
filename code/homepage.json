@@ -1,0 +1,68 @@
+{
+  "projects": [
+    {
+      "name": "ABot-World", "cover": "world",
+      "url": "https://amap-cvlab.github.io/ABot-World/",
+      "en": "An interactive world model that responds to your actions.",
+      "zh": "在可交互的世界里，每个动作都会影响接下来发生的事。"
+    },
+    {
+      "name": "ABot-Earth", "cover": "earth",
+      "url": "https://abot-earth.amap.com/",
+      "en": "Planetary-scale 3D reconstruction from satellite imagery.",
+      "zh": "基于卫星影像的行星级三维重建。"
+    },
+    {
+      "name": "ABot-Recon", "cover": "recon",
+      "url": "https://amap-cvlab.github.io/ABot-Recon-html/",
+      "en": "Reconstruct a 3D scene as video streams in, frame by frame.",
+      "zh": "从连续视频中逐帧重建三维场景，还原沿途的空间结构。"
+    },
+    {
+      "name": "ABot-N", "cover": "nav", "alt_en": "Amap Tutu on a tree-lined city street", "alt_zh": "高德途途走在城市的银杏树下",
+      "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/",
+      "en": "A robot that can find its way to a place you name.",
+      "zh": "说出目的地，机器人就能自主找路。"
+    },
+    {
+      "name": "ABot-M", "cover": "manip",
+      "url": "https://amap-cvlab.github.io/ABot-Manipulation/",
+      "en": "One model coordinates how a robot moves and handles objects.",
+      "zh": "用同一个模型协调机器人的移动与操作，让它走近目标、伸手抓取。"
+    },
+    {
+      "name": "ABot-ER", "cover": "er",
+      "url": "https://amap-cvlab.github.io/ABot-ER/",
+      "en": "Robots interpret a scene and plan the steps to complete a task.",
+      "zh": "让机器人看懂眼前的场景，找到目标，并规划完成任务的步骤。"
+    }
+  ],
+  "visitor_map": {
+    "url": "https://mapmyvisitors.com/web/1c15e",
+    "counter": "https://mapmyvisitors.com/map.png?d=wQjV7K6tiWOnmLQP6EHW6Nts04cNKhPIGb7ZB3X_WcI&cl=ffffff"
+  },
+  "research": [
+    "World Modeling",
+    "3D Generation & Reconstruction",
+    "Embodied AI",
+    "Map & Autonomous Driving",
+    "Human-Centric AI",
+    "General Deep Learning"
+  ],
+  "repos_over_200_stars": [
+    "amap-cvlab/ABot-World",
+    "amap-cvlab/ABot-Recon",
+    "amap-cvlab/ABot-Manipulation",
+    "amap-cvlab/ABot-PhysWorld",
+    "amap-cvlab/ABot-Navigation",
+    "amap-cvlab/MV-Painter",
+    "amap-cvlab/OmniNav",
+    "amap-cvlab/ABot-Earth-0.5",
+    "amap-cvlab/ABot-Claw",
+    "Fantasy-AMAP/fantasy-talking",
+    "Fantasy-AMAP/fantasy-portrait",
+    "Fantasy-AMAP/fantasy-world",
+    "MIV-XJTU/FSDrive",
+    "MIV-XJTU/JanusVLN"
+  ]
+}

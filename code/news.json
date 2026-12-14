@@ -1,0 +1,820 @@
+[
+  {
+    "date": "2026-12-04",
+    "name": "ABot-World-0.5",
+    "zh": "Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。",
+    "en": "Iris-5B is open source and the technical report is available. Try Iris in Studio and Halo-30B on Reactor.",
+    "url": "https://amap-cvlab.github.io/ABot-World/",
+    "featured": 1
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Stable3R",
+    "zh": "开源流式三维重建代码与预训练权重，论文入选 NeurIPS 2026。",
+    "en": "Code and pretrained weights are available for streaming 3D reconstruction. The paper appears at NeurIPS 2026.",
+    "url": "https://venite-xjc.github.io/Stable3R-page/"
+  },
+  {
+    "date": "2026-11-27",
+    "name": "FantasyEvo",
+    "zh": "公开研究论文，利用生成视频中的物理错误改进提示词。",
+    "en": "The paper shows how physical errors in generated videos can guide prompt revisions.",
+    "url": "https://fantasy-amap.github.io/FantasyEvo/"
+  },
+  {
+    "date": "2026-11-26",
+    "name": "WorldRoamBench",
+    "zh": "发布长时稳定性评测工具与排行榜，追踪世界模型在持续交互中的变化。",
+    "en": "A new toolkit and leaderboard track how world models hold up during long interactions.",
+    "url": "https://worldroam.amap.com/"
+  },
+  {
+    "date": "2026-11-25",
+    "name": "ABot-World-0.5",
+    "zh": "Halo-30B 上线 Reactor，支持实时交互和音画同步生成。",
+    "en": "Halo-30B launches on Reactor with real-time interaction and synchronized audio and video.",
+    "url": "https://go.reactor.inc/abot-halo"
+  },
+  {
+    "date": "2026-11-24",
+    "name": "ABot-World-0.5",
+    "zh": "发布 Iris-5B 和 Iris-BiT，开放六个交互示例与 Studio 在线体验。",
+    "en": "Iris-5B and Iris-BiT debut with six interactive examples and an online Studio demo.",
+    "url": "https://amap-cvlab.github.io/ABot-World/"
+  },
+  {
+    "date": "2026-11-05",
+    "name": "ABot-World-0.5",
+    "zh": "Halo-30B 在当期 WBench 导航评测中获综合分（84.8）与物理性得分（74.2）双项第一。",
+    "en": "Halo-30B ranks first on WBench Navigation for both average score (84.8) and physics (74.2) in the November 5 submission.",
+    "url": "https://meituan-longcat.github.io/WBench/#leaderboard"
+  },
+  {
+    "date": "2026-10-19",
+    "name": "ABot-ER",
+    "zh": "在 Hugging Face 公开具身推理模型和数据。",
+    "en": "Embodied reasoning models and data are available on Hugging Face.",
+    "url": "https://amap-cvlab.github.io/ABot-ER/"
+  },
+  {
+    "date": "2026-10-16",
+    "name": "TriFold",
+    "zh": "发布三维场景生成研究，用三个平面表征不规则分布的三维高斯。",
+    "en": "The paper presents a three-plane representation of 3D Gaussians for scene generation.",
+    "url": "https://fantasy-amap.github.io/TriFold/"
+  },
+  {
+    "date": "2026-10-14",
+    "name": "ABot-ER",
+    "zh": "开放训练与评测代码。",
+    "en": "Training and evaluation code is available.",
+    "url": "https://amap-cvlab.github.io/ABot-ER/"
+  },
+  {
+    "date": "2026-10-14",
+    "name": "ABot-Recon",
+    "zh": "新增点云视频和俯视图，展示长序列重建结果。",
+    "en": "New point cloud videos and bird’s-eye views show reconstructions over long sequences.",
+    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+  },
+  {
+    "date": "2026-10-14",
+    "name": "OneLA",
+    "zh": "发布跨游戏、驾驶、导航和机器人操作的潜在动作学习研究。",
+    "en": "The paper introduces a shared action representation for games, driving, navigation and robotics.",
+    "url": "https://fantasy-amap.github.io/OneLA/"
+  },
+  {
+    "date": "2026-10-13",
+    "name": "ABot-ER",
+    "zh": "发布统一具身推理技术报告，介绍数据与模型如何协同改进。",
+    "en": "The report describes how data and models evolve together for embodied reasoning.",
+    "url": "https://amap-cvlab.github.io/ABot-ER/"
+  },
+  {
+    "date": "2026-10-13",
+    "name": "LongForcing",
+    "zh": "公开长时世界推演研究，探索如何减轻长视频中的误差累积。",
+    "en": "The paper investigates how to reduce drift in long world model rollouts.",
+    "url": "https://fantasy-amap.github.io/LongForcing/"
+  },
+  {
+    "date": "2026-10-13",
+    "name": "GAD",
+    "zh": "发布几何注意力蒸馏研究，改善镜头运动时的场景一致性。",
+    "en": "The paper presents geometry attention distillation for more consistent video generation.",
+    "url": "https://fantasy-amap.github.io/GAD/"
+  },
+  {
+    "date": "2026-09-25",
+    "name": "ABot-Recon",
+    "zh": "开放微调脚本，支持 18 个数据源。",
+    "en": "Fine-tuning scripts now support 18 data sources.",
+    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+  },
+  {
+    "date": "2026-09-16",
+    "name": "ABot-Recon",
+    "zh": "完成对爱芯元智 AX650N 神经网络处理器的适配。",
+    "en": "Streaming reconstruction now runs on the AXERA AX650N neural processor.",
+    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+  },
+  {
+    "date": "2026-09-11",
+    "name": "OmniNav",
+    "zh": "发布面向 R2R、RxR 和 OVON 的流匹配模型权重。",
+    "en": "Flow matching checkpoints are available for R2R, RxR and OVON.",
+    "url": "https://astra-amap.github.io/omninav.github.io/"
+  },
+  {
+    "date": "2026-09-10",
+    "name": "ABot-Earth 0.7",
+    "zh": "在线地球更新建筑细节，修复地面空洞，改善不同缩放级别的切换。",
+    "en": "The interactive globe gains finer buildings, fewer gaps in the terrain and smoother transitions between levels of detail.",
+    "url": "https://abot-earth.amap.com/"
+  },
+  {
+    "date": "2026-09-08",
+    "name": "ABot-World-0",
+    "zh": "在 Docker Hub 和阿里云容器镜像服务发布运行环境镜像。",
+    "en": "Docker images are available on Docker Hub and Alibaba Cloud Container Registry.",
+    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+  },
+  {
+    "date": "2026-09",
+    "name": "Stable3R",
+    "zh": "流式三维重建论文获 NeurIPS 2026 录用。",
+    "en": "NeurIPS 2026 accepts the paper on stable streaming 3D reconstruction.",
+    "url": "https://venite-xjc.github.io/Stable3R-page/"
+  },
+  {
+    "date": "2026-08-31",
+    "name": "ABot-Recon",
+    "zh": "上线 Hugging Face 交互演示。",
+    "en": "An interactive demo is live on Hugging Face.",
+    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+  },
+  {
+    "date": "2026-08-27",
+    "name": "ABot-Recon",
+    "zh": "发布流式三维重建技术报告，研究局部上下文对长序列重建的作用。",
+    "en": "The report examines how local context affects long-horizon streaming 3D reconstruction.",
+    "url": "https://amap-cvlab.github.io/ABot-Recon-html/"
+  },
+  {
+    "date": "2026-08-18",
+    "name": "GS-Voxel",
+    "zh": "公开利用卫星影像生成大规模三维高斯场景的研究。",
+    "en": "The paper presents a method for generating large 3D Gaussian scenes from satellite imagery.",
+    "url": "https://arxiv.org/abs/2608.17988"
+  },
+  {
+    "date": "2026-08-17",
+    "name": "UniMapGen",
+    "zh": "开放大规模地图生成的推理和评测代码。",
+    "en": "Inference and evaluation code is available for large-scale map generation.",
+    "url": "https://amap-cvlab.github.io/UniMapGen/"
+  },
+  {
+    "date": "2026-08-17",
+    "name": "JanusVLN",
+    "zh": "补充 Conda 环境配置和 Docker 部署教程。",
+    "en": "New guides cover Conda setup and Docker deployment.",
+    "url": "https://miv-xjtu.github.io/JanusVLN.github.io/"
+  },
+  {
+    "date": "2026-08-15",
+    "name": "ABot-World-0",
+    "zh": "公开 24 小时不间断的交互式世界推演演示。",
+    "en": "Watch a continuous 24-hour world model rollout.",
+    "url": "https://amap-cvlab.github.io/abot-world-0-24h/"
+  },
+  {
+    "date": "2026-08-11",
+    "name": "CE-Nav",
+    "zh": "开放模仿学习与强化学习训练代码。",
+    "en": "Training code is available for imitation learning and reinforcement learning.",
+    "url": "https://ce-nav.github.io/"
+  },
+  {
+    "date": "2026-08-11",
+    "name": "SocialNav",
+    "zh": "公开适配 Qwen2-VL 和 Qwen2.5-VL 的动作专家模型。",
+    "en": "Action experts are available for Qwen2-VL and Qwen2.5-VL.",
+    "url": "https://amap-eai.github.io/SocialNav/"
+  },
+  {
+    "date": "2026-08-03",
+    "name": "ABot-World-0",
+    "zh": "在 Hugging Face 与 ModelScope 发布 Explorer-500h 数据集，包含 500 小时带动作标注的交互视频。",
+    "en": "Explorer-500h brings 500 hours of action-annotated interactive video to Hugging Face and ModelScope.",
+    "url": "https://huggingface.co/datasets/acvlab/ABot-World-Explorer-500h"
+  },
+  {
+    "date": "2026-07-22",
+    "name": "ABot-World-0",
+    "zh": "发布技术报告，介绍如何在单张消费级显卡上持续进行交互式世界推演。",
+    "en": "The technical report describes continuous interactive world simulation on a single desktop GPU.",
+    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+  },
+  {
+    "date": "2026-07-21",
+    "name": "ABot-M0.5",
+    "zh": "开源移动操作模型的推理代码、权重及 LIBERO 和 RoboCasa365 评测工具。",
+    "en": "The mobile manipulation model now includes open weights, inference code and evaluation tools for LIBERO and RoboCasa365.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/",
+    "featured": 4
+  },
+  {
+    "date": "2026-07-21",
+    "name": "ABot-AgentOS",
+    "zh": "项目页上线，展示机器人如何在多次任务之间保留多模态记忆。",
+    "en": "The project page showcases how a robot retains multimodal memories across tasks.",
+    "url": "https://arxiv.org/abs/2607.10350"
+  },
+  {
+    "date": "2026-07-15",
+    "name": "ABot-N1",
+    "zh": "开放 ABotN-Bench，评测机器人能否根据坐标、地点名或物体名称找到目标。",
+    "en": "ABotN-Bench tests how well robots navigate to coordinates, named places and objects in 3D reconstructions of real scenes.",
+    "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/",
+    "featured": 3
+  },
+  {
+    "date": "2026-07-13",
+    "name": "ABot-3DWorld 0",
+    "zh": "发布通用三维世界模型，支持从文字、图片或视频生成可自由探索的场景。",
+    "en": "The new model turns text, images or video into 3D scenes that users can explore.",
+    "url": "https://amap-cvlab.github.io/ABot-3DWorld/"
+  },
+  {
+    "date": "2026-07-13",
+    "name": "ABot-World-0",
+    "zh": "上线 Reactor，开放实时交互体验。",
+    "en": "The first interactive world model is live on Reactor.",
+    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+  },
+  {
+    "date": "2026-07-11",
+    "name": "ABot-N1",
+    "zh": "发布视觉语言导航基础模型技术报告，介绍室内外导航能力与评测方法。",
+    "en": "The report presents a vision-language foundation model for indoor and outdoor navigation.",
+    "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/"
+  },
+  {
+    "date": "2026-07-11",
+    "name": "ABot-AgentOS",
+    "zh": "发布通用机器人智能体操作系统技术报告，介绍长期多模态记忆机制。",
+    "en": "The report introduces a robotic agent operating system with lifelong multimodal memory.",
+    "url": "https://arxiv.org/abs/2607.10350"
+  },
+  {
+    "date": "2026-07-10",
+    "name": "ABot-World-0",
+    "zh": "公布 500 小时交互视频训练数据的开源计划。",
+    "en": "The team announces plans to release 500 hours of action-annotated training video.",
+    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+  },
+  {
+    "date": "2026-07-09",
+    "name": "ABot-World-0",
+    "zh": "开源 5B-LF 因果模型、推理代码和本地 Gradio 演示，推出 ABot World Studio。",
+    "en": "The 5B-LF causal model, inference code and local Gradio demo launch alongside ABot World Studio.",
+    "url": "https://amap-cvlab.github.io/ABot-World/abot-world-0.html"
+  },
+  {
+    "date": "2026-07-01",
+    "name": "ABot-M0.5",
+    "zh": "发布移动操作世界动作模型技术报告，统一建模机器人移动与物体操作。",
+    "en": "The report introduces a world action model that coordinates robot mobility and manipulation.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/"
+  },
+  {
+    "date": "2026-07",
+    "name": "Reasoning Over Space",
+    "zh": "地理空间推理与下一兴趣点推荐研究发表于 ACL 2026。",
+    "en": "ACL 2026 publishes the paper on geographic reasoning for next-place recommendation.",
+    "url": "https://aclanthology.org/2026.acl-long.332/"
+  },
+  {
+    "date": "2026-06-26",
+    "name": "ABot-M0.6",
+    "zh": "公开 RoboCasa365 评测工具。",
+    "en": "Evaluation tools are available for RoboCasa365.",
+    "url": "https://github.com/amap-cvlab/ABot-M0.6-for-Robocasa365"
+  },
+  {
+    "date": "2026-06-08",
+    "name": "ABot-Earth 0.5",
+    "zh": "发布行星级三维重建模型，可在线探索由卫星影像重建的地貌和建筑。",
+    "en": "Explore terrain and buildings reconstructed from satellite images on an interactive, planetary-scale 3D globe.",
+    "url": "https://abot-earth.amap.com/",
+    "featured": 2
+  },
+  {
+    "date": "2026-06-01",
+    "name": "ABot-M0",
+    "zh": "接入 RLinf，支持通过 PPO 进行强化学习训练。",
+    "en": "RLinf integration adds support for reinforcement learning with PPO.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html"
+  },
+  {
+    "date": "2026-06",
+    "name": "CVPR 2026",
+    "zh": "SocialNav 入选口头报告并获最佳论文提名，AstraNav-Memory、FantasyVLN 和 NavForesee 同期发表。",
+    "en": "SocialNav is an oral presentation and Best Paper Candidate. AstraNav-Memory, FantasyVLN and NavForesee also appear at CVPR.",
+    "url": "https://amap-eai.github.io/SocialNav/"
+  },
+  {
+    "date": "2026-06",
+    "name": "RehearseVLA",
+    "zh": "发表于 CVPR 2026，利用物理一致的世界模型为机器人操作策略提供模拟训练环境。",
+    "en": "The CVPR 2026 paper uses a physically consistent world model to simulate robot interactions for post-training.",
+    "url": "https://isee-laboratory.github.io/world-env.github.io/"
+  },
+  {
+    "date": "2026-06",
+    "name": "IROS 2026",
+    "zh": "ABot-Explorer 和 AsyncShield 两篇论文入选口头报告。",
+    "en": "Explore Like Humans and AsyncShield are selected for oral presentations.",
+    "url": "https://github.com/amap-cvlab/ABot-Explorer"
+  },
+  {
+    "date": "2026-06",
+    "name": "Seeing Space and Motion",
+    "zh": "几何与运动感知的潜在动作学习研究发表于 ICRA 2026。",
+    "en": "ICRA 2026 publishes the study of geometry and motion in latent action learning.",
+    "url": "https://dblp.org/rec/conf/icra/CaiYCLCXXH26"
+  },
+  {
+    "date": "2026-05-29",
+    "name": "ABot-OCR",
+    "zh": "发布技术报告、模型权重与文字识别推理代码。",
+    "en": "The technical report, model weights and OCR inference code are available.",
+    "url": "https://github.com/amap-cvlab/ABot-OCR"
+  },
+  {
+    "date": "2026-05-15",
+    "name": "Sat3DGen",
+    "zh": "公开从卫星影像重建街道级三维场景的论文。",
+    "en": "The paper describes how satellite images can reveal street-level 3D scenes.",
+    "url": "https://qianmingduowan.github.io/Sat3DGen_project_page/"
+  },
+  {
+    "date": "2026-04-27",
+    "name": "Sat3DGen",
+    "zh": "开源代码、数据和模型权重，上线交互演示。",
+    "en": "The release includes code, data, pretrained weights and an interactive demo.",
+    "url": "https://qianmingduowan.github.io/Sat3DGen_project_page/"
+  },
+  {
+    "date": "2026-04-27",
+    "name": "AsyncShield",
+    "zh": "发布云端导航模型与机器人端异步协作的研究。",
+    "en": "The paper presents an on-device adapter for asynchronous navigation with cloud models.",
+    "url": "https://dblp.org/rec/conf/iros/YangCGWXSWLX26"
+  },
+  {
+    "date": "2026-04-21",
+    "name": "ABot-Explorer",
+    "zh": "发布自主探索研究，介绍机器人如何边探索边构建场景图。",
+    "en": "Explore Like Humans describes how a robot builds a scene graph as it explores.",
+    "url": "https://github.com/amap-cvlab/ABot-Explorer"
+  },
+  {
+    "date": "2026-04-19",
+    "name": "Amap Tutu",
+    "zh": "高德首款四足具身机器人公开亮相，现场演示引导服务。",
+    "en": "Amap’s first quadruped robot makes its public debut as a robotic guide.",
+    "url": "https://www.alibabagroup.com/en-US/document-1985777930214572032",
+    "name_zh": "高德途途"
+  },
+  {
+    "date": "2026-04-15",
+    "name": "ABot-Explorer",
+    "zh": "项目仓库加入探索智能体与评测脚本。",
+    "en": "The repository adds an exploration agent and evaluation scripts.",
+    "url": "https://github.com/amap-cvlab/ABot-Explorer"
+  },
+  {
+    "date": "2026-04-11",
+    "name": "ABot-Claw",
+    "zh": "公开研究报告，介绍跨任务积累经验与多机器人协作。",
+    "en": "The report explores persistent memory and cooperation among robotic agents.",
+    "url": "https://github.com/amap-cvlab/ABot-Claw"
+  },
+  {
+    "date": "2026-04",
+    "name": "ABot-PhysWorld",
+    "zh": "开放动作到视频的训练与推理代码，以及直接偏好优化工具。",
+    "en": "The release adds action-to-video training and inference code and tools for direct preference optimization.",
+    "url": "https://github.com/amap-cvlab/ABot-PhysWorld"
+  },
+  {
+    "date": "2026-04",
+    "name": "Reasoning Over Space",
+    "zh": "公开下一兴趣点推荐代码。",
+    "en": "Code for geographic next-place recommendation is available.",
+    "url": "https://github.com/amap-cvlab/Reasoning-Over-Space"
+  },
+  {
+    "date": "2026-04",
+    "name": "ABot-PhysWorld",
+    "zh": "登顶当月 WorldArena 榜单，并获 CVPR 2026 GigaBrain 挑战赛世界模型赛道第二名。",
+    "en": "The model leads the April WorldArena ranking and takes second place in the CVPR 2026 GigaBrain world model challenge.",
+    "url": "https://github.com/amap-cvlab/ABot-PhysWorld"
+  },
+  {
+    "date": "2026-03-31",
+    "name": "ABot-Claw",
+    "zh": "仓库加入多机器人协作代码。",
+    "en": "The repository adds code for multi-robot cooperation.",
+    "url": "https://github.com/amap-cvlab/ABot-Claw"
+  },
+  {
+    "date": "2026-03-27",
+    "name": "ABot-M0",
+    "zh": "开放训练代码、模型权重与训练数据。",
+    "en": "Training code, model weights and training data are available.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html"
+  },
+  {
+    "date": "2026-03-24",
+    "name": "ABot-PhysWorld",
+    "zh": "发布物理对齐的机器人操作世界模型技术报告。",
+    "en": "The report introduces a physics-aligned world model for robotic manipulation.",
+    "url": "https://github.com/amap-cvlab/ABot-PhysWorld"
+  },
+  {
+    "date": "2026-03-23",
+    "name": "SocialNav",
+    "zh": "发布面向人群环境的机器人导航模型。",
+    "en": "The first release focuses on robot navigation in spaces shared with people.",
+    "url": "https://amap-eai.github.io/SocialNav/"
+  },
+  {
+    "date": "2026-03-17",
+    "name": "CE-Nav",
+    "zh": "更新跨机器人导航模型权重。",
+    "en": "Updated checkpoints are available for cross-embodiment navigation.",
+    "url": "https://ce-nav.github.io/"
+  },
+  {
+    "date": "2026-03",
+    "name": "ABot-PhysWorld",
+    "zh": "开放推理、监督微调、数据与 EZS-Bench 评测工具。",
+    "en": "The first release includes inference and supervised fine-tuning code, data and EZS-Bench.",
+    "url": "https://github.com/amap-cvlab/ABot-PhysWorld"
+  },
+  {
+    "date": "2026-02-27",
+    "name": "ABot-M0",
+    "zh": "开放模型权重与机器人操作推理代码。",
+    "en": "Model weights and inference code for robotic manipulation are available.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html"
+  },
+  {
+    "date": "2026-02-27",
+    "name": "OMA-MAT",
+    "zh": "发布在线导航细化模型和数据集。",
+    "en": "The online navigation refinement model and dataset are available.",
+    "url": "https://wallelwan.github.io/OMA-MAT/"
+  },
+  {
+    "date": "2026-02-12",
+    "name": "ABot-N0",
+    "zh": "发布多任务具身导航基础模型技术报告。",
+    "en": "The report introduces a vision-language-action model for multiple embodied navigation tasks.",
+    "url": "https://amap-cvlab.github.io/ABot-Navigation/ABot-N0/"
+  },
+  {
+    "date": "2026-02-12",
+    "name": "OmniNav",
+    "zh": "发布开放词汇目标导航模型权重。",
+    "en": "New weights are available for open-vocabulary object navigation.",
+    "url": "https://astra-amap.github.io/omninav.github.io/"
+  },
+  {
+    "date": "2026-02-11",
+    "name": "ABot-M0",
+    "zh": "发布机器人操作基础模型技术报告，介绍动作流形学习。",
+    "en": "The report introduces action manifold learning for robotic manipulation.",
+    "url": "https://amap-cvlab.github.io/ABot-Manipulation/m0/index.html"
+  },
+  {
+    "date": "2026-02",
+    "name": "FantasyWorld",
+    "zh": "开放三维一致性世界模型的推理代码与模型权重。",
+    "en": "Inference code and weights are available for geometry-consistent world generation.",
+    "url": "https://fantasy-amap.github.io/fantasy-world/"
+  },
+  {
+    "date": "2026-02",
+    "name": "CVPR 2026",
+    "zh": "FantasyVLN、SocialNav、AstraNav-Memory 和 NavForesee 等导航论文获录用。",
+    "en": "Accepted navigation papers include FantasyVLN, SocialNav, AstraNav-Memory and NavForesee.",
+    "url": "https://fantasy-amap.github.io/fantasy-vln/"
+  },
+  {
+    "date": "2026-01-21",
+    "name": "AstraNav-World",
+    "zh": "公开用于前瞻导航的世界模型权重。",
+    "en": "World model weights are available for foresight navigation.",
+    "url": "https://github.com/amap-cvlab/AstraNav-World"
+  },
+  {
+    "date": "2026-01-20",
+    "name": "AstraNav-Memory",
+    "zh": "发布多组长时导航记忆模型权重。",
+    "en": "New checkpoints support long-term memory for navigation.",
+    "url": "https://astra-amap.github.io/AstraNav-Memory.github.io/"
+  },
+  {
+    "date": "2026-01-07",
+    "name": "Amap Flying Street View",
+    "zh": "高德发布 AI 驱动的飞行街景，支持从空中视角浏览城市。",
+    "en": "Amap introduces AI-powered aerial views for exploring cities.",
+    "url": "https://www.alibabagroup.com/en-US/document-1945578421555822592",
+    "name_zh": "高德飞行街景"
+  },
+  {
+    "date": "2026-01",
+    "name": "FantasyVLN",
+    "zh": "开源视觉语言导航模型的训练代码、推理代码和权重。",
+    "en": "Training code, inference code and model weights are available for vision-language navigation.",
+    "url": "https://fantasy-amap.github.io/fantasy-vln/"
+  },
+  {
+    "date": "2026-01",
+    "name": "ICLR 2026",
+    "zh": "七篇论文获录用，分别为Online Navigation Refinement、JanusVLN、CE-Nav、OmniNav、FantasyWorld、Sat3DGen、CLoD-GS。",
+    "en": "Seven papers accepted, including Online Navigation Refinement, JanusVLN, CE-Nav, OmniNav, FantasyWorld, Sat3DGen and CLoD-GS.",
+    "url": "#tech"
+  },
+  {
+    "date": "2025-12-30",
+    "name": "AstraNav-Memory",
+    "zh": "开放长时记忆模型的训练和推理代码。",
+    "en": "Training and inference code is available for the long-term navigation memory model.",
+    "url": "https://astra-amap.github.io/AstraNav-Memory.github.io/"
+  },
+  {
+    "date": "2025-12-30",
+    "name": "OmniNav",
+    "zh": "新增开放词汇目标导航的快慢双系统联合推理。",
+    "en": "A new inference path combines fast and slow policies for open-vocabulary object navigation.",
+    "url": "https://astra-amap.github.io/omninav.github.io/"
+  },
+  {
+    "date": "2025-12-29",
+    "name": "AstraNav-World",
+    "zh": "发布前瞻导航世界模型与 Action Former 推理代码。",
+    "en": "The release introduces a world model for foresight navigation and Action Former inference code.",
+    "url": "https://github.com/amap-cvlab/AstraNav-World"
+  },
+  {
+    "date": "2025-12-28",
+    "name": "FantasyWorld",
+    "zh": "0.1 版本以 78.55 分位列当期 WorldScore-Static 三维场景榜首。",
+    "en": "Version 0.1 leads the 3D WorldScore-Static ranking with a score of 78.55.",
+    "url": "https://fantasy-amap.github.io/fantasy-world/"
+  },
+  {
+    "date": "2025-12-13",
+    "name": "OmniNav",
+    "zh": "公开导航模型权重。",
+    "en": "Navigation model weights are available.",
+    "url": "https://astra-amap.github.io/omninav.github.io/"
+  },
+  {
+    "date": "2025-12-11",
+    "name": "OmniNav",
+    "zh": "公开训练代码和纯视觉导航推理代码。",
+    "en": "Training and vision-only navigation inference code is available.",
+    "url": "https://astra-amap.github.io/omninav.github.io/"
+  },
+  {
+    "date": "2025-11-06",
+    "name": "JanusVLN",
+    "zh": "更新 Extra 模型权重，修正早期版本。",
+    "en": "A corrected Extra checkpoint replaces the earlier version.",
+    "url": "https://miv-xjtu.github.io/JanusVLN.github.io/"
+  },
+  {
+    "date": "2025-11",
+    "name": "AAAI 2026",
+    "zh": "五篇论文获录用。UniMapGen 入选口头报告，另四篇为 PriorDrive、PAMR、FantasyTalking2 和 FantasyHSI。",
+    "en": "Five papers accepted. UniMapGen is an oral presentation, alongside PriorDrive, PAMR, FantasyTalking2 and FantasyHSI.",
+    "url": "https://amap-cvlab.github.io/UniMapGen/"
+  },
+  {
+    "date": "2025-11",
+    "name": "PAMR",
+    "zh": "公开融合交通规则的自回归地图构建代码。",
+    "en": "Code is available for autoregressive mapping with traffic rules.",
+    "url": "https://miv-xjtu.github.io/PAMR/"
+  },
+  {
+    "date": "2025-11",
+    "name": "PriorDrive",
+    "zh": "公开利用先验地图增强在线高精地图构建的代码。",
+    "en": "Code is available for online HD mapping with prior maps.",
+    "url": "https://miv-xjtu.github.io/PriorDrive/"
+  },
+  {
+    "date": "2025-10-21",
+    "name": "CE-Nav",
+    "zh": "仓库加入跨机器人导航推理代码。",
+    "en": "The repository adds inference code for cross-embodiment navigation.",
+    "url": "https://ce-nav.github.io/"
+  },
+  {
+    "date": "2025-10-18",
+    "name": "JanusVLN",
+    "zh": "仓库加入视觉语言导航训练与评测脚本。",
+    "en": "The repository adds training and evaluation scripts for vision-language navigation.",
+    "url": "https://miv-xjtu.github.io/JanusVLN.github.io/"
+  },
+  {
+    "date": "2025-10",
+    "name": "CLoD-GS",
+    "zh": "开源支持连续细节层次的三维高斯渲染代码。",
+    "en": "Code is available for 3D Gaussian rendering with continuous levels of detail.",
+    "url": "https://github.com/amap-cvlab/CLoD-GS"
+  },
+  {
+    "date": "2025-10",
+    "name": "SeqGrowGraph",
+    "zh": "开放车道拓扑图生成代码。",
+    "en": "Code is available for lane topology graph generation.",
+    "url": "https://github.com/MIV-XJTU/SeqGrowGraph"
+  },
+  {
+    "date": "2025-09-25",
+    "name": "FantasyWorld",
+    "zh": "发布联合预测视频和三维几何的世界模型论文。",
+    "en": "The paper presents a world model that predicts video and 3D geometry together.",
+    "url": "https://fantasy-amap.github.io/fantasy-world/"
+  },
+  {
+    "date": "2025-09-19",
+    "name": "FutureSightDrive",
+    "zh": "入选 NeurIPS 2025 Spotlight，研究视觉推演如何辅助自动驾驶决策。",
+    "en": "NeurIPS 2025 selects the study of visual reasoning for autonomous driving as a Spotlight.",
+    "url": "https://miv-xjtu.github.io/FSDrive.github.io/"
+  },
+  {
+    "date": "2025-09-01",
+    "name": "FantasyHSI",
+    "zh": "发布基于视频生成的四维人与场景交互研究。",
+    "en": "The paper explores 4D human-scene interaction through video generation.",
+    "url": "https://fantasy-amap.github.io/fantasy-hsi/"
+  },
+  {
+    "date": "2025-08-15",
+    "name": "FantasyTalking2",
+    "zh": "发布音频驱动人像动画的新一代模型论文。",
+    "en": "The paper presents a new approach to audio-driven portrait animation.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking2/"
+  },
+  {
+    "date": "2025-08-14",
+    "name": "FantasyPortrait",
+    "zh": "接入 ComfyUI-Wan 工作流。",
+    "en": "ComfyUI-Wan adds support for multi-character portrait animation.",
+    "url": "https://fantasy-amap.github.io/fantasy-portrait/"
+  },
+  {
+    "date": "2025-08-12",
+    "name": "FantasyPortrait",
+    "zh": "公开推理代码、模型权重和数据集。",
+    "en": "Inference code, weights and a dataset are available.",
+    "url": "https://fantasy-amap.github.io/fantasy-portrait/"
+  },
+  {
+    "date": "2025-07-17",
+    "name": "FantasyPortrait",
+    "zh": "发布多人表情驱动人像动画研究。",
+    "en": "The paper presents expression-driven portrait animation for multiple characters.",
+    "url": "https://fantasy-amap.github.io/fantasy-portrait/"
+  },
+  {
+    "date": "2025-07-07",
+    "name": "FantasyTalking",
+    "zh": "发布人像视频生成使用指南。",
+    "en": "A new guide covers how to animate a portrait from audio.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking/"
+  },
+  {
+    "date": "2025-07-05",
+    "name": "FantasyTalking",
+    "zh": "音频驱动人像视频生成论文获 ACM MM 2025 录用。",
+    "en": "ACM Multimedia 2025 accepts the paper on audio-driven talking portraits.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking/"
+  },
+  {
+    "date": "2025-06-26",
+    "name": "SeqGrowGraph",
+    "zh": "车道拓扑学习论文获 ICCV 2025 录用。",
+    "en": "ICCV 2025 accepts the paper on incremental lane graph generation.",
+    "url": "https://github.com/MIV-XJTU/SeqGrowGraph"
+  },
+  {
+    "date": "2025-06-17",
+    "name": "FutureSightDrive",
+    "zh": "开放训练与评测代码。",
+    "en": "Training and evaluation code is available.",
+    "url": "https://miv-xjtu.github.io/FSDrive.github.io/"
+  },
+  {
+    "date": "2025-06",
+    "name": "HumanRig",
+    "zh": "人形角色自动绑定研究入选 CVPR 2025 Highlight。",
+    "en": "The paper on automatic rigging of humanoid characters appears as a CVPR 2025 Highlight.",
+    "url": "https://c8241998.github.io/HumanRig/"
+  },
+  {
+    "date": "2025-05-23",
+    "name": "FutureSightDrive",
+    "zh": "发布 FSDrive 项目，展示时空世界模型在自动驾驶中的应用。",
+    "en": "The FSDrive project shows how a spatiotemporal world model can inform driving decisions.",
+    "url": "https://miv-xjtu.github.io/FSDrive.github.io/"
+  },
+  {
+    "date": "2025-04-30",
+    "name": "MVPainter",
+    "zh": "开放三维纹理生成的训练与推理代码及模型权重。",
+    "en": "Training and inference code and model weights are available for 3D texture generation.",
+    "url": "https://amap-cvlab.github.io/MV-Painter"
+  },
+  {
+    "date": "2025-04-29",
+    "name": "G3PT",
+    "zh": "自回归三维生成论文获 IJCAI 2025 录用。",
+    "en": "IJCAI 2025 accepts the paper on autoregressive 3D generation.",
+    "url": "https://www.ijcai.org/proceedings/2025/262"
+  },
+  {
+    "date": "2025-04-29",
+    "name": "FantasyTalking",
+    "zh": "接入 ComfyUI-Wan，支持通过节点工作流生成人像视频。",
+    "en": "ComfyUI-Wan adds a node-based workflow for talking portrait generation.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking/"
+  },
+  {
+    "date": "2025-04-29",
+    "name": "MapDR",
+    "zh": "开放 RuleVLM 推理代码与适配器权重。",
+    "en": "The release adds RuleVLM inference code and adapter weights.",
+    "url": "https://miv-xjtu.github.io/MapDR/"
+  },
+  {
+    "date": "2025-04-28",
+    "name": "FantasyTalking",
+    "zh": "开放人像视频生成的推理代码和模型权重。",
+    "en": "Inference code and weights are available for talking portrait generation.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking/"
+  },
+  {
+    "date": "2025-04-24",
+    "name": "FantasyID",
+    "zh": "开放身份保持视频生成的推理代码与模型权重。",
+    "en": "Inference code and model weights are available for identity-preserving video generation.",
+    "url": "https://fantasy-amap.github.io/fantasy-id/"
+  },
+  {
+    "date": "2025-04-07",
+    "name": "FantasyTalking",
+    "zh": "公开从音频和单张人像生成说话视频的论文。",
+    "en": "The paper describes how to animate a single portrait from speech.",
+    "url": "https://fantasy-amap.github.io/fantasy-talking/"
+  },
+  {
+    "date": "2025-04-04",
+    "name": "MapDR",
+    "zh": "交通标志与驾驶规则评测研究入选 CVPR 2025 Highlight。",
+    "en": "The benchmark for traffic signs and driving rules is selected as a CVPR 2025 Highlight.",
+    "url": "https://miv-xjtu.github.io/MapDR/"
+  },
+  {
+    "date": "2025-03",
+    "name": "MapDR",
+    "zh": "公开交通标志与驾驶规则评测数据集。",
+    "en": "The benchmark dataset is available for studying how traffic signs inform driving decisions.",
+    "url": "https://miv-xjtu.github.io/MapDR/"
+  },
+  {
+    "date": "2025-03",
+    "name": "GF-NeRF",
+    "zh": "大规模场景渲染研究发表于 WACV 2025。",
+    "en": "WACV 2025 publishes the paper on large-scale scene rendering.",
+    "url": "https://shaomq2187.github.io/GF-NeRF/"
+  },
+  {
+    "date": "2025-02-19",
+    "name": "FantasyID",
+    "zh": "发布身份保持视频生成研究。",
+    "en": "The paper presents a method for keeping faces consistent across generated video frames.",
+    "url": "https://fantasy-amap.github.io/fantasy-id/"
+  }
+]
