@@ -25,14 +25,16 @@ Feel free to ⭐ the repos below to stay updated.
 
 # 🔈 News
 
+- Dec 17, 2026 – **ICLR 2027** 10 papers from our lab were accepted, covering world models, 3D generation and embodied AI.
 - Dec 4, 2026 – [**ABot-World-0.5**](https://amap-cvlab.github.io/ABot-World/) Iris-5B is open source and the technical report is available. Try Iris in Studio and Halo-30B on Reactor.
 - Jun 8, 2026 – [**ABot-Earth 0.5**](https://abot-earth.amap.com/) Explore terrain and buildings reconstructed from satellite images on an interactive, planetary-scale 3D globe.
 - Jul 15, 2026 – [**ABot-N1**](https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/) ABotN-Bench tests how well robots navigate to coordinates, named places and objects in 3D reconstructions of real scenes.
 - Jul 21, 2026 – [**ABot-M0.5**](https://amap-cvlab.github.io/ABot-Manipulation/) The mobile manipulation model now includes open weights, inference code and evaluation tools for LIBERO and RoboCasa365.
 
 <details>
-<summary>All news (116)</summary>
+<summary>All news (117)</summary>
 
+- Dec 17, 2026 – **ICLR 2027** 10 papers from our lab were accepted, covering world models, 3D generation and embodied AI.
 - Dec 4, 2026 – [**ABot-World-0.5**](https://amap-cvlab.github.io/ABot-World/) Iris-5B is open source and the technical report is available. Try Iris in Studio and Halo-30B on Reactor.
 - Dec 3, 2026 – [**Stable3R**](https://venite-xjc.github.io/Stable3R-page/) Code and pretrained weights are available for streaming 3D reconstruction. The paper appears at NeurIPS 2026.
 - Nov 27, 2026 – [**FantasyEvo**](https://fantasy-amap.github.io/FantasyEvo/) The paper shows how physical errors in generated videos can guide prompt revisions.
@@ -351,6 +353,27 @@ The first dataset for automatic rigging of 3D generated digital humans and a tra
 We study perception, reasoning, and action of intelligent agents in both virtual and physical environments. By integrating vision-language models and reinforcement learning, we build embodied agents capable of environmental perception, goal planning, and task execution, forming a unified cognitive foundation for robots and digital humans.
 <br><br>
 
+### SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=dYaSYgFNud)
+
+SimpleTouch studies whether vision-language-action models can learn contact-rich manipulation without tactile policy pretraining.
+<br><br>
+
+### EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=QbabRBVOSp)
+
+EgoHumanoid-V2 transfers coordinated whole-body skills from humans to humanoid robots for tasks that combine movement and manipulation.
+<br><br>
+
+### Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=YaXjwsO8oM)
+
+This work uses first-person recordings of human whole-body motion to pretrain a model for humanoid locomotion and manipulation.
+<br><br>
+
 ### ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-ABot%20ER-blue.svg)](https://amap-cvlab.github.io/ABot-ER/)
@@ -576,9 +599,24 @@ ABot-3DWorld turns text, images or video into 3D scenes that users can explore f
 ABot-PhysWorld predicts how objects respond to robotic manipulation and aligns the predictions with physical interactions.
 <br><br>
 
-### WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models
+### ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=f1MMCsXnVb)
+
+ViSPaC encodes camera poses to control camera motion in generated videos.
+<br><br>
+
+### ActForge: Action-Faithful Robot World Model with Counterfactual Feedback
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=aCaaVRzpI5)
+
+ActForge uses counterfactual feedback to help a robot world model predict the effects of actions.
+<br><br>
+
+### WorldRoamBench: Evaluating Long-Horizon Stability of Interactive World Models
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-WorldRoamBench-blue.svg)](https://worldroam.amap.com/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=QrVhQvM6H2)
 [![arXiv](https://img.shields.io/badge/Arxiv-2606.31672-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2606.31672)
 [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=GitHub)](https://github.com/amap-cvlab/WorldRoamBench)
 ![GitHub Stars](https://img.shields.io/github/stars/amap-cvlab/WorldRoamBench)
@@ -589,6 +627,7 @@ WorldRoamBench tests whether interactive worlds remain stable over long sequence
 ### OneLA: Learning Many Worlds from Latent Actions
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-OneLA-blue.svg)](https://fantasy-amap.github.io/OneLA/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=ae0Tjshnen)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.20160-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.20160)
 
 OneLA learns shared action representations from unlabeled videos of games, navigation, driving and robot tasks.
@@ -597,6 +636,7 @@ OneLA learns shared action representations from unlabeled videos of games, navig
 ### LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-LongForcing-blue.svg)](https://fantasy-amap.github.io/LongForcing/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=6XyVfTkAQ9)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.18289-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.18289)
 
 LongForcing trains world models on longer sequences of their own predictions to reduce errors that build up during generation.
@@ -605,6 +645,7 @@ LongForcing trains world models on longer sequences of their own predictions to 
 ### GAD: Geometry Attention Distillation for Consistent Video Generation
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-GAD-blue.svg)](https://fantasy-amap.github.io/GAD/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=wvdfZ30q5p)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.18779-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.18779)
 
 GAD transfers geometric correspondences to a video model so it can track the same scene points as the camera moves.
@@ -696,6 +737,7 @@ Stable3R updates geometric references as the camera moves through a scene to red
 ### TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-TriFold-blue.svg)](https://fantasy-amap.github.io/TriFold/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=Yrf4JrVpJa)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.23050-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.23050)
 
 TriFold arranges 3D Gaussians on three planes to learn a compact representation for reconstructing and generating scenes.

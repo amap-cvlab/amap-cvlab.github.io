@@ -26,14 +26,16 @@
 
 # 🔈 精选动态
 
+- 2026年12月17日 – **ICLR 2027** 高德视觉技术中心 10 篇论文获录用，涵盖世界模型、三维生成与具身智能。
 - 2026年12月4日 – [**ABot-World-0.5**](https://amap-cvlab.github.io/ABot-World/) Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。
 - 2026年6月8日 – [**ABot-Earth 0.5**](https://abot-earth.amap.com/) 发布行星级三维重建模型，可在线探索由卫星影像重建的地貌和建筑。
 - 2026年7月15日 – [**ABot-N1**](https://amap-cvlab.github.io/ABot-Navigation/ABot-N1/) 开放 ABotN-Bench，评测机器人能否根据坐标、地点名或物体名称找到目标。
 - 2026年7月21日 – [**ABot-M0.5**](https://amap-cvlab.github.io/ABot-Manipulation/) 开源移动操作模型的推理代码、权重及 LIBERO 和 RoboCasa365 评测工具。
 
 <details>
-<summary>全部动态 (116)</summary>
+<summary>全部动态 (117)</summary>
 
+- 2026年12月17日 – **ICLR 2027** 高德视觉技术中心 10 篇论文获录用，涵盖世界模型、三维生成与具身智能。
 - 2026年12月4日 – [**ABot-World-0.5**](https://amap-cvlab.github.io/ABot-World/) Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。
 - 2026年12月3日 – [**Stable3R**](https://venite-xjc.github.io/Stable3R-page/) 开源流式三维重建代码与预训练权重，论文入选 NeurIPS 2026。
 - 2026年11月27日 – [**FantasyEvo**](https://fantasy-amap.github.io/FantasyEvo/) 公开研究论文，利用生成视频中的物理错误改进提示词。
@@ -352,6 +354,27 @@ MindDriver 结合视觉与文本推理，逐步从道路场景理解推导出驾
 研究智能体在虚拟与物理环境中的感知、思考与行动机制。通过视觉语言模型与强化学习的结合，构建可在三维空间中感知环境、规划目标、执行任务的具身智能体，为机器人与虚拟人提供统一的认知框架。
 <br><br>
 
+### SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=dYaSYgFNud)
+
+SimpleTouch 研究视觉语言动作模型能否在不进行触觉策略预训练的情况下，学会依赖接触的操作任务。
+<br><br>
+
+### EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=QbabRBVOSp)
+
+EgoHumanoid-V2 将人类全身协调技能迁移到人形机器人，用于移动操作任务。
+<br><br>
+
+### Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=YaXjwsO8oM)
+
+这项研究利用第一人称视角下的人体全身运动数据，预训练人形机器人的移动操作模型。
+<br><br>
+
 ### ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-ABot%20ER-blue.svg)](https://amap-cvlab.github.io/ABot-ER/)
@@ -577,9 +600,24 @@ ABot-3DWorld 将文本、图像或视频转化为可从不同视角自由探索�
 ABot-PhysWorld 预测机器人操作下物体的运动，并使预测结果符合物理规律。
 <br><br>
 
-### WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models
+### ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=f1MMCsXnVb)
+
+ViSPaC 通过编码相机位姿，控制生成视频中的镜头运动。
+<br><br>
+
+### ActForge: Action-Faithful Robot World Model with Counterfactual Feedback
+
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=aCaaVRzpI5)
+
+ActForge 利用反事实反馈，帮助机器人世界模型预测动作产生的影响。
+<br><br>
+
+### WorldRoamBench: Evaluating Long-Horizon Stability of Interactive World Models
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-WorldRoamBench-blue.svg)](https://worldroam.amap.com/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=QrVhQvM6H2)
 [![arXiv](https://img.shields.io/badge/Arxiv-2606.31672-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2606.31672)
 [![GitHub](https://img.shields.io/badge/Code-GitHub-181717.svg?logo=GitHub)](https://github.com/amap-cvlab/WorldRoamBench)
 ![GitHub Stars](https://img.shields.io/github/stars/amap-cvlab/WorldRoamBench)
@@ -590,6 +628,7 @@ WorldRoamBench 评测交互式世界模型在长时间连续操作下的稳定�
 ### OneLA: Learning Many Worlds from Latent Actions
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-OneLA-blue.svg)](https://fantasy-amap.github.io/OneLA/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=ae0Tjshnen)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.20160-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.20160)
 
 OneLA 从游戏、导航、驾驶和机器人操作视频中学习跨场景共享的动作表示，无需人工标注动作。
@@ -598,6 +637,7 @@ OneLA 从游戏、导航、驾驶和机器人操作视频中学习跨场景共�
 ### LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-LongForcing-blue.svg)](https://fantasy-amap.github.io/LongForcing/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=6XyVfTkAQ9)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.18289-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.18289)
 
 LongForcing 让世界模型在训练时学习修正自身长序列预测中累积的误差。
@@ -606,6 +646,7 @@ LongForcing 让世界模型在训练时学习修正自身长序列预测中累�
 ### GAD: Geometry Attention Distillation for Consistent Video Generation
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-GAD-blue.svg)](https://fantasy-amap.github.io/GAD/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=wvdfZ30q5p)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.18779-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.18779)
 
 GAD 将几何模型学到的空间对应关系蒸馏到视频模型中，帮助模型在镜头移动时保持场景一致。
@@ -697,6 +738,7 @@ Stable3R 在相机移动时更新几何参考，减少流式三维重建中的�
 ### TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation
 
 [![Project](https://img.shields.io/badge/🌐%20%20Project-TriFold-blue.svg)](https://fantasy-amap.github.io/TriFold/)
+[![Conference](https://img.shields.io/badge/%F0%9F%8F%9B%20%20Conference-ICLR%202027-green.svg)](https://openreview.net/forum?id=Yrf4JrVpJa)
 [![arXiv](https://img.shields.io/badge/Arxiv-2610.23050-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2610.23050)
 
 TriFold 将不规则分布的三维高斯组织到三个平面上，学习用于场景重建和生成的紧凑表示。
