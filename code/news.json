@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-17",
+    "name": "ICLR 2027",
+    "zh": "高德视觉技术中心 10 篇论文获录用，涵盖世界模型、三维生成与具身智能。",
+    "en": "10 papers from our lab were accepted, covering world models, 3D generation and embodied AI.",
+    "url": "#tech",
+    "featured": 0
+  },
+  {
     "date": "2026-12-04",
     "name": "ABot-World-0.5",
     "zh": "Iris-5B 已开源，技术报告已发布。可在 Studio 体验 Iris，在 Reactor 体验 Halo-30B。",

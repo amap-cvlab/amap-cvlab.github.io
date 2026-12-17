@@ -349,6 +349,33 @@
         "intro_zh": "研究智能体在虚拟与物理环境中的感知、思考与行动机制。通过视觉语言模型与强化学习的结合，构建可在三维空间中感知环境、规划目标、执行任务的具身智能体，为机器人与虚拟人提供统一的认知框架。",
         "papers": [
             {
+                "title": "SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?",
+                "intro": "SimpleTouch studies whether vision-language-action models can learn contact-rich manipulation without tactile policy pretraining.",
+                "intro_zh": "SimpleTouch 研究视觉语言动作模型能否在不进行触觉策略预训练的情况下，学会依赖接触的操作任务。",
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=dYaSYgFNud"
+                }
+            },
+            {
+                "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+                "intro": "EgoHumanoid-V2 transfers coordinated whole-body skills from humans to humanoid robots for tasks that combine movement and manipulation.",
+                "intro_zh": "EgoHumanoid-V2 将人类全身协调技能迁移到人形机器人，用于移动操作任务。",
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=QbabRBVOSp"
+                }
+            },
+            {
+                "title": "Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining",
+                "intro": "This work uses first-person recordings of human whole-body motion to pretrain a model for humanoid locomotion and manipulation.",
+                "intro_zh": "这项研究利用第一人称视角下的人体全身运动数据，预训练人形机器人的移动操作模型。",
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=YaXjwsO8oM"
+                }
+            },
+            {
                 "title": "ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution",
                 "homepage": true,
                 "intro": "ABot-ER combines scene understanding, spatial reasoning and task planning for robots.",
@@ -727,8 +754,30 @@
                 }
             },
             {
-                "title": "WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models",
+                "title": "ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation",
+                "intro": "ViSPaC encodes camera poses to control camera motion in generated videos.",
+                "intro_zh": "ViSPaC 通过编码相机位姿，控制生成视频中的镜头运动。",
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=f1MMCsXnVb"
+                }
+            },
+            {
+                "title": "ActForge: Action-Faithful Robot World Model with Counterfactual Feedback",
+                "intro": "ActForge uses counterfactual feedback to help a robot world model predict the effects of actions.",
+                "intro_zh": "ActForge 利用反事实反馈，帮助机器人世界模型预测动作产生的影响。",
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=aCaaVRzpI5"
+                }
+            },
+            {
+                "title": "WorldRoamBench: Evaluating Long-Horizon Stability of Interactive World Models",
                 "homepage": true,
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=QrVhQvM6H2"
+                },
                 "intro": "WorldRoamBench tests whether interactive worlds remain stable over long sequences of actions.",
                 "intro_zh": "WorldRoamBench 评测交互式世界模型在长时间连续操作下的稳定性。",
                 "arxiv": {
@@ -745,6 +794,10 @@
             {
                 "title": "OneLA: Learning Many Worlds from Latent Actions",
                 "homepage": true,
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=ae0Tjshnen"
+                },
                 "intro": "OneLA learns shared action representations from unlabeled videos of games, navigation, driving and robot tasks.",
                 "intro_zh": "OneLA 从游戏、导航、驾驶和机器人操作视频中学习跨场景共享的动作表示，无需人工标注动作。",
                 "arxiv": {
@@ -758,6 +811,10 @@
             {
                 "title": "LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout",
                 "homepage": true,
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=6XyVfTkAQ9"
+                },
                 "intro": "LongForcing trains world models on longer sequences of their own predictions to reduce errors that build up during generation.",
                 "intro_zh": "LongForcing 让世界模型在训练时学习修正自身长序列预测中累积的误差。",
                 "arxiv": {
@@ -771,6 +828,10 @@
             {
                 "title": "GAD: Geometry Attention Distillation for Consistent Video Generation",
                 "homepage": true,
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=wvdfZ30q5p"
+                },
                 "intro": "GAD transfers geometric correspondences to a video model so it can track the same scene points as the camera moves.",
                 "intro_zh": "GAD 将几何模型学到的空间对应关系蒸馏到视频模型中，帮助模型在镜头移动时保持场景一致。",
                 "arxiv": {
@@ -919,6 +980,10 @@
             {
                 "title": "TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation",
                 "homepage": true,
+                "publish": {
+                    "id": "ICLR 2027",
+                    "url": "https://openreview.net/forum?id=Yrf4JrVpJa"
+                },
                 "intro": "TriFold arranges 3D Gaussians on three planes to learn a compact representation for reconstructing and generating scenes.",
                 "intro_zh": "TriFold 将不规则分布的三维高斯组织到三个平面上，学习用于场景重建和生成的紧凑表示。",
                 "arxiv": {
